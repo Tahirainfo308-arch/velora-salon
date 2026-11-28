@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-burgundy: #542536;
+  --color-burgundy-dark: #3e1a28;
+  --color-ivory: #f8f4ee;
+  --color-champagne: #c6a477;
+  --color-rose: #e8d5d2;
+  --color-charcoal: #272323;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+body {
+  @apply bg-ivory font-sans text-charcoal antialiased;
+}
+
+::selection {
+  background: var(--color-rose);
+  color: var(--color-burgundy-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-champagne);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-10;
+  }
+
+  .heading-display {
+    @apply font-display tracking-tight text-charcoal;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-champagne-dark;
+  }
+
+  .surface-card {
+    @apply rounded-card border border-charcoal/10 bg-white shadow-soft;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-medium text-charcoal/80;
+  }
+
+  .field-control {
+    @apply w-full rounded-control border border-charcoal/15 bg-white px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 transition-colors focus:border-champagne focus:outline-none focus:ring-2 focus:ring-champagne/20 disabled:cursor-not-allowed disabled:bg-ivory;
+  }
+
+  .divider {
+    @apply h-px w-full bg-charcoal/10;
+  }
+}
