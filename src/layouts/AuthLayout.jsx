@@ -11,7 +11,7 @@ const highlights = [
   {
     icon: ShieldCheck,
     title: 'Built with care',
-    description: 'Secure foundations for client data and daily operations.',
+    description: 'Calm foundations for client data and daily operations.',
   },
   {
     icon: Star,
@@ -22,27 +22,24 @@ const highlights = [
 
 export default function AuthLayout() {
   return (
-    <div className="grid min-h-screen lg:grid-cols-[1fr_0.9fr]">
-      <div className="flex flex-col px-5 py-8 sm:px-10 lg:px-14">
-        <div className="mx-auto flex w-full max-w-md flex-1 flex-col">
-          <Logo />
-          <div className="my-auto w-full py-12">
-            <Outlet />
-          </div>
-          <p className="text-xs text-charcoal/40">© {new Date().getFullYear()} VELORA. All rights reserved.</p>
-        </div>
-      </div>
-
-      <aside className="relative hidden overflow-hidden bg-burgundy px-14 py-14 text-ivory lg:flex lg:flex-col lg:justify-between">
-        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full border border-ivory/10" />
-        <div className="absolute -bottom-32 -left-20 h-[28rem] w-[28rem] rounded-full border border-ivory/10" />
-        <div className="absolute right-16 top-1/3 h-52 w-52 rounded-full border border-champagne/20" />
+    <div className="grid min-h-screen lg:grid-cols-[0.9fr_1fr]">
+      <aside className="relative hidden overflow-hidden bg-burgundy px-12 py-12 text-ivory lg:flex lg:flex-col lg:justify-between">
+        <img
+          src="/images/salon-interior.jpg"
+          alt="Refined salon interior"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover opacity-25"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-burgundy/95 via-burgundy/85 to-burgundy-dark" aria-hidden="true" />
+        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full border border-ivory/10" aria-hidden="true" />
+        <div className="absolute -bottom-32 -left-20 h-[28rem] w-[28rem] rounded-full border border-ivory/10" aria-hidden="true" />
+        <div className="absolute right-16 top-1/3 h-52 w-52 rounded-full border border-champagne/20" aria-hidden="true" />
 
         <div className="relative flex items-center justify-between">
+          <Logo inverted />
           <Badge tone="gold" className="border-champagne/30 bg-champagne/10 text-champagne-light">
             VELORA OS
           </Badge>
-          <span className="text-[10px] uppercase tracking-[0.3em] text-ivory/45">Est. 2026</span>
         </div>
 
         <div className="relative max-w-md">
@@ -76,6 +73,20 @@ export default function AuthLayout() {
           <span className="h-px flex-1 bg-ivory/10" />
         </div>
       </aside>
+
+      <main className="flex flex-col px-5 py-8 sm:px-10 lg:px-14">
+        <div className="mx-auto flex w-full max-w-md flex-1 flex-col">
+          <div className="lg:hidden">
+            <Logo />
+          </div>
+          <div className="my-auto w-full py-12">
+            <Outlet />
+          </div>
+          <p className="text-xs text-charcoal/40">
+            © {new Date().getFullYear()} VELORA. All rights reserved.
+          </p>
+        </div>
+      </main>
     </div>
   )
 }

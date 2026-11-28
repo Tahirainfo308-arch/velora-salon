@@ -2,13 +2,14 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowRight, Eye, EyeOff } from 'lucide-react'
+import { Apple, ArrowRight, Chrome, Eye, EyeOff } from 'lucide-react'
 import { Badge, Button, Input } from '@/components/common'
 import { loginSchema } from '@/lib/validation'
 
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false)
   const [submitted, setSubmitted] = useState(false)
+  const [socialProvider, setSocialProvider] = useState('')
   const {
     register,
     handleSubmit,
@@ -78,6 +79,36 @@ export default function LoginPage() {
           Sign in
         </Button>
       </form>
+
+      <div className="mt-8 flex items-center gap-3">
+        <span className="h-px flex-1 bg-charcoal/10" />
+        <span className="text-[11px] uppercase tracking-[0.14em] text-charcoal/40">or continue with</span>
+        <span className="h-px flex-1 bg-charcoal/10" />
+      </div>
+
+      <div className="mt-5 grid grid-cols-2 gap-3">
+        <Button
+          type="button"
+          variant="outline"
+          leftIcon={Chrome}
+          onClick={() => setSocialProvider('Google')}
+        >
+          Google
+        </Button>
+        <Button
+          type="button"
+          variant="outline"
+          leftIcon={Apple}
+          onClick={() => setSocialProvider('Apple')}
+        >
+          Apple
+        </Button>
+      </div>
+      {socialProvider && (
+        <p className="mt-3 text-center text-xs text-charcoal/45">
+          {socialProvider} sign-in is demo UI only — no external connection is made.
+        </p>
+      )}
 
       <p className="mt-8 text-center text-sm text-charcoal/50">
         New to VELORA?{' '}

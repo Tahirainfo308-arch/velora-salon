@@ -2,12 +2,13 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowLeft, ArrowRight, Mail } from 'lucide-react'
-import { Badge, Button, Input } from '@/components/common'
+import { ArrowLeft, ArrowRight, CheckCircle2, Mail } from 'lucide-react'
+import { Button, Input } from '@/components/common'
 import { forgotPasswordSchema } from '@/lib/validation'
 
 export default function ForgotPasswordPage() {
   const [submitted, setSubmitted] = useState(false)
+  const [email, setEmail] = useState('')
   const {
     register,
     handleSubmit,
@@ -17,7 +18,38 @@ export default function ForgotPasswordPage() {
     mode: 'onBlur',
   })
 
-  const onSubmit = () => setSubmitted(true)
+  const onSubmit = (values) => {
+    setEmail(values.email)
+    setSubmitted(true)
+  }
+
+  if (submitted) {
+    return (
+      <div>
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
+          <CheckCircle2 className="h-7 w-7" />
+        </span>
+        <p className="eyebrow mt-7">Confirmation</p>
+        <h1 className="mt-4 font-display text-4xl leading-tight text-charcoal">Check your inbox</h1>
+        <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
+          We validated <span className="font-medium text-charcoal">{email}</span>. In a live product,
+          a reset link would be sent there. This frontend demo does not send emails.
+        </p>
+
+        <div className="mt-8 rounded-card border border-charcoal/10 bg-ivory/70 p-4 text-xs leading-relaxed text-charcoal/50">
+          Frontend simulation only — no message has been sent and no account data is changed.
+        </div>
+
+        <Link
+          to="/login"
+          className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-burgundy hover:text-burgundy-dark"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          Back to sign in
+        </Link>
+      </div>
+    )
+  }
 
   return (
     <div>
@@ -29,14 +61,6 @@ export default function ForgotPasswordPage() {
       <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
         Enter your work email and we will prepare a secure reset link in the next phase.
       </p>
-
-      {submitted && (
-        <div className="mt-6">
-          <Badge tone="success" dot>
-            Email validated — no message has been sent
-          </Badge>
-        </div>
-      )}
 
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-9 space-y-5">
         <Input

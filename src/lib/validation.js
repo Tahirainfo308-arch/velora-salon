@@ -9,6 +9,7 @@ export const registerSchema = loginSchema
   .extend({
     fullName: z.string().min(2, 'Enter your full name'),
     confirmPassword: z.string().min(8, 'Confirm your password'),
+    terms: z.boolean().refine((value) => value === true, 'You must accept the terms'),
   })
   .refine((values) => values.password === values.confirmPassword, {
     message: 'Passwords do not match',

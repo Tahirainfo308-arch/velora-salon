@@ -80,6 +80,27 @@ export default function RegisterPage() {
           error={errors.confirmPassword?.message}
           {...formRegister('confirmPassword')}
         />
+        <div>
+          <label className="flex items-start gap-3 text-xs leading-relaxed text-charcoal/60">
+            <input
+              type="checkbox"
+              className="mt-0.5 h-4 w-4 shrink-0 accent-burgundy"
+              {...formRegister('terms')}
+            />
+            <span>
+              I agree to the{' '}
+              <Link to="/faq" className="font-medium text-burgundy hover:text-burgundy-dark">
+                terms of service
+              </Link>{' '}
+              and{' '}
+              <Link to="/faq" className="font-medium text-burgundy hover:text-burgundy-dark">
+                privacy policy
+              </Link>
+              .
+            </span>
+          </label>
+          {errors.terms && <p className="mt-1.5 text-xs text-red-600">{errors.terms.message}</p>}
+        </div>
         <Button type="submit" size="lg" className="w-full" rightIcon={ArrowRight}>
           Create account
         </Button>
