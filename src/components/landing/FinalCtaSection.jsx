@@ -5,15 +5,15 @@ import Reveal from '@/components/landing/Reveal'
 
 export default function FinalCtaSection() {
   return (
-    <section id="get-started" className="bg-burgundy py-20 text-ivory sm:py-24">
+    <section id="get-started" className="bg-gradient-to-br from-burgundy via-burgundy to-flame/40 py-20 text-ivory sm:py-24">
       <div className="container-shell">
         <Reveal className="relative overflow-hidden rounded-panel border border-ivory/15 px-7 py-14 text-center sm:px-14 sm:py-20">
           <div className="absolute -left-20 -top-24 h-72 w-72 rounded-full border border-ivory/10" aria-hidden="true" />
           <div className="absolute -bottom-28 -right-16 h-80 w-80 rounded-full border border-champagne/20" aria-hidden="true" />
-          <div className="absolute left-1/2 top-0 h-px w-32 -translate-x-1/2 bg-champagne" aria-hidden="true" />
+          <div className="absolute left-1/2 top-0 h-px w-32 -translate-x-1/2 bg-gradient-to-r from-flame via-ember to-gold" aria-hidden="true" />
 
           <div className="relative">
-            <span className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-champagne/40 bg-ivory/5 text-champagne-light">
+            <span className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-ivory/5 text-gold">
               <Sparkles className="h-4 w-4" />
             </span>
             <p className="mt-7 text-[11px] font-semibold uppercase tracking-[0.24em] text-champagne-light">
@@ -27,15 +27,14 @@ export default function FinalCtaSection() {
               of beauty business is calm, clear and beautifully managed.
             </p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-              <Button as={Link} to="/register" variant="gold" size="lg" rightIcon={ArrowRight}>
+              <Button as={Link} to="/register" variant="warm" size="lg" rightIcon={ArrowRight}>
                 Start Free
               </Button>
               <Button
                 as={Link}
                 to="/contact"
-                variant="ghost"
+                variant="ghostLight"
                 size="lg"
-                className="border border-ivory/20 text-ivory hover:bg-ivory/10 hover:text-ivory"
               >
                 Book a Demo
               </Button>

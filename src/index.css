@@ -9,6 +9,10 @@
   --color-champagne: #c6a477;
   --color-rose: #e8d5d2;
   --color-charcoal: #272323;
+  --color-flame: #c40c0c;
+  --color-ember: #ff6500;
+  --color-marigold: #ff8a08;
+  --color-gold: #ffc100;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }

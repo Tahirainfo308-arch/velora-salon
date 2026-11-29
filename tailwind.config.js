@@ -16,6 +16,10 @@ export default {
         },
         rose: '#E8D5D2',
         charcoal: '#272323',
+        flame: '#C40C0C',
+        ember: '#FF6500',
+        marigold: '#FF8A08',
+        gold: '#FFC100',
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],

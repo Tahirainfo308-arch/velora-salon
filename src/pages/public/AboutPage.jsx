@@ -76,7 +76,7 @@ export default function AboutPage() {
               that protects all three.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button as={Link} to="/register" size="lg" rightIcon={ArrowRight}>
+              <Button as={Link} to="/register" variant="warm" size="lg" rightIcon={ArrowRight}>
                 Explore VELORA
               </Button>
               <Button as={Link} to="/contact" variant="outline" size="lg">
@@ -294,7 +294,7 @@ export default function AboutPage() {
                 Explore the screens, flows and details shaped for modern beauty businesses.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">
-                <Button as={Link} to="/features" variant="gold" size="lg" rightIcon={ArrowRight}>
+                <Button as={Link} to="/features" variant="warm" size="lg" rightIcon={ArrowRight}>
                   Explore features
                 </Button>
                 <Button

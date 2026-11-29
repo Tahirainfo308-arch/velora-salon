@@ -125,7 +125,7 @@ export default function FeaturesPage() {
               to the final reconciliation, with nothing feeling like admin.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button as={Link} to="/register" size="lg" rightIcon={ArrowRight}>
+              <Button as={Link} to="/register" variant="warm" size="lg" rightIcon={ArrowRight}>
                 Start with VELORA
               </Button>
               <Button as={Link} to="/pricing" variant="outline" size="lg">
@@ -317,7 +317,7 @@ export default function FeaturesPage() {
                 the platform.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">
-                <Button as={Link} to="/register" variant="gold" size="lg" rightIcon={ArrowRight}>
+                <Button as={Link} to="/register" variant="warm" size="lg" rightIcon={ArrowRight}>
                   Get started
                 </Button>
                 <Button

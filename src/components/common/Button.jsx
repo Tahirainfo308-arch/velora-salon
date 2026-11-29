@@ -12,6 +12,7 @@ const variants = {
   ghost: 'text-charcoal/70 hover:bg-charcoal/5 hover:text-charcoal',
   ghostLight: 'border border-ivory/20 text-ivory hover:bg-ivory/10 hover:text-ivory',
   gold: 'bg-champagne text-white shadow-soft hover:bg-champagne-dark hover:shadow-lift',
+  warm: 'bg-gradient-to-r from-gold via-marigold to-ember text-charcoal shadow-soft hover:brightness-105 hover:shadow-lift active:translate-y-px',
 }
 
 const sizes = {

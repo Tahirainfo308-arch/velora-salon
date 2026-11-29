@@ -188,7 +188,7 @@ export default function ServicesPage() {
                 Choose a salon, service, specialist and time in a booking journey designed to feel as
                 polished as the experience itself.
               </p>
-              <Button as={Link} to="/book" variant="gold" size="lg" className="mt-9" rightIcon={ArrowRight}>
+              <Button as={Link} to="/book" variant="warm" size="lg" className="mt-9" rightIcon={ArrowRight}>
                 Browse availability
               </Button>
             </div>
