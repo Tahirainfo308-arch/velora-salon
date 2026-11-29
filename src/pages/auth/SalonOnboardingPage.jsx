@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, Check, Plus, Sparkles, Trash2 } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowLeft, ArrowRight, Check, Plus, Sparkles, Trash2 } from '@/components/common/Icon'
 import { Badge, Button, Card, Input } from '@/components/common'
 
 const STORAGE_KEY = 'velora-onboarding'

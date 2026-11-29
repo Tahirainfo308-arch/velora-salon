@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams } from '@/lib/router'
 import {
   ArrowRight,
   CalendarDays,
@@ -10,7 +10,7 @@ import {
   Phone,
   Sparkles,
   UserRound,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import { Badge, Button, Card, EmptyState, PageHeader } from '@/components/common'
 import { emptyBookingDraft, salons, services, stylists } from '@/data/booking'
 import { useLocalStorage } from '@/hooks/useLocalStorage'

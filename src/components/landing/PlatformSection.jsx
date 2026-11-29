@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '@/lib/router'
 import {
   ArrowRight,
   CalendarDays,
@@ -8,7 +8,7 @@ import {
   Scissors,
   Search,
   Users,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import { Avatar, Badge, Button } from '@/components/common'
 import Reveal from '@/components/landing/Reveal'
 import SectionIntro from '@/components/landing/SectionIntro'

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { ArrowRight, MapPin, Search, Star } from 'lucide-react'
+import { useNavigate } from '@/lib/router'
+import { ArrowRight, MapPin, Search, Star } from '@/components/common/Icon'
 import { Badge, Button, Card, EmptyState, Input, PageHeader } from '@/components/common'
 import { emptyBookingDraft, salons } from '@/data/booking'
 import { useLocalStorage } from '@/hooks/useLocalStorage'

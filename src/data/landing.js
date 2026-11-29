@@ -7,7 +7,7 @@ import {
   UserRound,
   Users,
   Zap,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 
 export const trustStats = [
   { value: '1,200+', label: 'Salons', detail: 'using the platform' },

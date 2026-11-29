@@ -1,4 +1,4 @@
-import { CalendarDays, CreditCard, Star, Users } from 'lucide-react'
+import { CalendarDays, CreditCard, Star, Users } from '@/components/common/Icon'
 
 export const dashboardStats = [
   {

@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
-import { ArrowRight, Check, Star } from 'lucide-react'
+import { Link, useNavigate, useParams } from '@/lib/router'
+import { ArrowRight, Check, Star } from '@/components/common/Icon'
 import { Avatar, Badge, Button, Card, EmptyState, PageHeader } from '@/components/common'
 import BookingSummary from '@/components/booking/BookingSummary'
 import { emptyBookingDraft, stylists } from '@/data/booking'

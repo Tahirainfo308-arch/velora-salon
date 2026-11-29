@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '@/lib/router'
 import { cn } from '@/utils/cn'
 
 export default function Logo({ to = '/', compact = false, inverted = false, className = '' }) {

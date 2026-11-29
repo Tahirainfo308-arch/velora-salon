@@ -1,4 +1,4 @@
-import { ChevronRight } from 'lucide-react'
+import { ChevronRight } from '@/components/common/Icon'
 import Reveal from '@/components/landing/Reveal'
 import SectionIntro from '@/components/landing/SectionIntro'
 import { howItWorks } from '@/data/landing'

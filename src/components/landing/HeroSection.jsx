@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { ArrowRight, Check, Sparkles, Star } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { motion } from '@/components/common/Motion'
+import { ArrowRight, Check, Sparkles, Star } from '@/components/common/Icon'
 import { Avatar, Button } from '@/components/common'
 
 const trustIndicators = ['Loved by salon owners', 'No credit card needed', 'Built for modern studios']

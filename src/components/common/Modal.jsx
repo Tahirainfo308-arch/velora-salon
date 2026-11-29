@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef } from 'react'
 import { createPortal } from 'react-dom'
-import { AnimatePresence, motion } from 'framer-motion'
-import { X } from 'lucide-react'
+import { AnimatePresence, motion } from '@/components/common/Motion'
+import { X } from '@/components/common/Icon'
 import { cn } from '@/utils/cn'
 
 const sizes = {

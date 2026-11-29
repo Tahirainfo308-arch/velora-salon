@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowRight, Sparkles } from '@/components/common/Icon'
 import { Button } from '@/components/common'
 import Reveal from '@/components/landing/Reveal'
 

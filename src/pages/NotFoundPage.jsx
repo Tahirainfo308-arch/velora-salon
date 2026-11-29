@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
-import { ArrowLeft } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowLeft } from '@/components/common/Icon'
 import { Button } from '@/components/common'
 
 export default function NotFoundPage() {

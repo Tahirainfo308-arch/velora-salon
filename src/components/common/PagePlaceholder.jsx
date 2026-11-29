@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion'
-import { ArrowUpRight, Check, Sparkles } from 'lucide-react'
+import { motion } from '@/components/common/Motion'
+import { ArrowUpRight, Check, Sparkles } from '@/components/common/Icon'
 import Badge from '@/components/common/Badge'
 import Card from '@/components/common/Card'
 import PageHeader from '@/components/common/PageHeader'

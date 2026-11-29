@@ -1,4 +1,4 @@
-import { Loader2 } from 'lucide-react'
+import { Loader2 } from '@/components/common/Icon'
 import { cn } from '@/utils/cn'
 
 export default function LoadingState({ label = 'Loading…', className }) {

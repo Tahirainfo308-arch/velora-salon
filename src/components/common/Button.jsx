@@ -1,6 +1,6 @@
 import { forwardRef } from 'react'
-import { Link } from 'react-router-dom'
-import { Loader2 } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { Loader2 } from '@/components/common/Icon'
 import { cn } from '@/utils/cn'
 
 const variants = {

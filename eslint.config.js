@@ -37,4 +37,10 @@ export default [
       ],
     },
   },
+  {
+    files: ['src/lib/router.jsx', 'src/components/common/Motion.jsx'],
+    rules: {
+      'react-refresh/only-export-components': 'off',
+    },
+  },
 ]

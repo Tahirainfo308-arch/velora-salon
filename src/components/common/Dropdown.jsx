@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronDown, MoreHorizontal } from 'lucide-react'
+import { AnimatePresence, motion } from '@/components/common/Motion'
+import { ChevronDown, MoreHorizontal } from '@/components/common/Icon'
 import { useClickOutside } from '@/hooks/useClickOutside'
 import { cn } from '@/utils/cn'
 

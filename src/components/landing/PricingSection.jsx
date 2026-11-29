@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
-import { ArrowUpRight, Check } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowUpRight, Check } from '@/components/common/Icon'
 import { Badge, Button, Card } from '@/components/common'
 import Reveal from '@/components/landing/Reveal'
 import SectionIntro from '@/components/landing/SectionIntro'

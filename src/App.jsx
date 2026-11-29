@@ -1,4 +1,4 @@
-import { BrowserRouter } from 'react-router-dom'
+import { BrowserRouter } from '@/lib/router'
 import ScrollToTop from '@/components/layout/ScrollToTop'
 import AppRoutes from '@/routes/AppRoutes'
 

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from '@/lib/router'
 import {
   ArrowLeft,
   CalendarCheck2,
@@ -12,7 +12,7 @@ import {
   Star,
   UserRound,
   Wallet,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import {
   Avatar,
   Badge,

@@ -1,7 +1,6 @@
-import { Link, useNavigate, useParams } from 'react-router-dom'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowRight, Mail, MessageSquare, Phone, UserRound } from 'lucide-react'
+import { Link, useNavigate, useParams } from '@/lib/router'
+import { useForm } from '@/lib/useForm'
+import { ArrowRight, Mail, MessageSquare, Phone, UserRound } from '@/components/common/Icon'
 import { Button, Card, EmptyState, Input, PageHeader } from '@/components/common'
 import BookingSummary from '@/components/booking/BookingSummary'
 import { createBookingReference, emptyBookingDraft } from '@/data/booking'
@@ -19,8 +18,7 @@ export default function CustomerDetailsPage() {
     handleSubmit,
     formState: { errors },
   } = useForm({
-    resolver: zodResolver(customerDetailsSchema),
-    mode: 'onBlur',
+    schema: customerDetailsSchema,
     defaultValues: draft.customer,
   })
 

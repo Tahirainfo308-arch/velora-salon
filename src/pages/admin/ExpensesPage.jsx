@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Plus, Receipt, Search, SlidersHorizontal, Trash2, Wallet } from 'lucide-react'
+import { Plus, Receipt, Search, SlidersHorizontal, Trash2, Wallet } from '@/components/common/Icon'
 import { Button, Card, EmptyState, Input, LoadingState, Modal, Select, Table } from '@/components/common'
 import { AdminPageHeader, FilterSelect, StatusBadge } from '@/components/admin/AdminUi'
 import { adminExpenses } from '@/data/admin'

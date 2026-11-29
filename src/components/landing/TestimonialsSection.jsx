@@ -1,4 +1,4 @@
-import { Star } from 'lucide-react'
+import { Star } from '@/components/common/Icon'
 import { Avatar, Card } from '@/components/common'
 import Reveal from '@/components/landing/Reveal'
 import SectionIntro from '@/components/landing/SectionIntro'

@@ -25,7 +25,7 @@ import {
   CreditCard,
   Plus,
   UserRound,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 
 const STORAGE_KEY = 'velora-admin-appointments'
 const FORM_ID = 'calendar-appointment-form'

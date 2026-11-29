@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Bell, Building2, Clock3, Palette, Save, Shield, Store } from 'lucide-react'
+import { Bell, Building2, Clock3, Palette, Save, Shield, Store } from '@/components/common/Icon'
 import { Button, Card, CardContent, CardHeader, Input, Select } from '@/components/common'
 import { AdminPageHeader } from '@/components/admin/AdminUi'
 import { businessHours, salonSettings } from '@/data/admin'

@@ -1,5 +1,5 @@
 import { forwardRef, useId } from 'react'
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown } from '@/components/common/Icon'
 import { cn } from '@/utils/cn'
 
 const Select = forwardRef(function Select(

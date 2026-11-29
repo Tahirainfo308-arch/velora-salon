@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion } from '@/components/common/Motion'
 
 export default function Reveal({ children, delay = 0, className = '' }) {
   const reduceMotion = useReducedMotion()

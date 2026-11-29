@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '@/lib/router'
 import {
   Area,
   AreaChart,
@@ -10,7 +10,7 @@ import {
   Tooltip,
   XAxis,
   YAxis,
-} from 'recharts'
+} from '@/components/common/Chart'
 import {
   ArrowUpRight,
   CalendarDays,
@@ -22,7 +22,7 @@ import {
   TrendingUp,
   UserRound,
   Users,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import {
   Avatar,
   Badge,
@@ -273,9 +273,9 @@ export default function AdminOverviewPage() {
                       <CartesianGrid stroke="#272323" strokeOpacity={0.08} vertical={false} />
                       <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                       <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} tickFormatter={(value) => `$${value / 1000}k`} />
-                      <Tooltip content={<ChartTooltip />} cursor={{ stroke: '#C6A477', strokeDasharray: '4 4' }} />
-                      <Area type="monotone" dataKey="target" name="Target" stroke="#C6A477" strokeDasharray="5 5" fill="transparent" strokeWidth={2} />
-                      <Area type="monotone" dataKey="revenue" name="Revenue" stroke="#542536" fill="#E8D5D2" fillOpacity={0.45} strokeWidth={2.5} />
+                      <Tooltip content={<ChartTooltip />} cursor={{ stroke: '#FEEC41', strokeDasharray: '4 4' }} />
+                      <Area type="monotone" dataKey="target" name="Target" stroke="#FEEC41" strokeDasharray="5 5" fill="transparent" strokeWidth={2} />
+                      <Area type="monotone" dataKey="revenue" name="Revenue" stroke="#760031" fill="#FFE3E1" fillOpacity={0.45} strokeWidth={2.5} />
                     </AreaChart>
                   </ResponsiveContainer>
                 </CardContent>
@@ -292,9 +292,9 @@ export default function AdminOverviewPage() {
                       <CartesianGrid stroke="#272323" strokeOpacity={0.08} vertical={false} />
                       <XAxis dataKey="day" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.5, fontSize: 11 }} />
                       <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.5, fontSize: 11 }} />
-                      <Tooltip content={<ChartTooltip />} cursor={{ fill: '#F8F4EE' }} />
-                      <Bar dataKey="appointments" name="Booked" fill="#542536" radius={[6, 6, 0, 0]} />
-                      <Bar dataKey="completed" name="Completed" fill="#C6A477" radius={[6, 6, 0, 0]} />
+                      <Tooltip content={<ChartTooltip />} cursor={{ fill: '#FFF9F2' }} />
+                      <Bar dataKey="appointments" name="Booked" fill="#760031" radius={[6, 6, 0, 0]} />
+                      <Bar dataKey="completed" name="Completed" fill="#FEEC41" radius={[6, 6, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 </CardContent>
@@ -401,8 +401,8 @@ export default function AdminOverviewPage() {
                     <CartesianGrid stroke="#272323" strokeOpacity={0.08} vertical={false} />
                     <XAxis dataKey="name" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.5, fontSize: 11 }} />
                     <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.5, fontSize: 11 }} />
-                    <Tooltip content={<ChartTooltip />} cursor={{ fill: '#F8F4EE' }} />
-                    <Bar dataKey="bookings" name="Bookings" fill="#542536" radius={[6, 6, 0, 0]} />
+                    <Tooltip content={<ChartTooltip />} cursor={{ fill: '#FFF9F2' }} />
+                    <Bar dataKey="bookings" name="Bookings" fill="#760031" radius={[6, 6, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </CardContent>

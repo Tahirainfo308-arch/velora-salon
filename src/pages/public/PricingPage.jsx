@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, Check, Minus, Sparkles } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowRight, ArrowUpRight, Check, Minus, Sparkles } from '@/components/common/Icon'
 import { Badge, Button, Card, FaqAccordion, Table } from '@/components/common'
 import Reveal from '@/components/landing/Reveal'
 import SectionIntro from '@/components/landing/SectionIntro'

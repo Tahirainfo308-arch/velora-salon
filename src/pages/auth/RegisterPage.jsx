@@ -1,8 +1,7 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowRight, Eye, EyeOff } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { useForm } from '@/lib/useForm'
+import { ArrowRight, Eye, EyeOff } from '@/components/common/Icon'
 import { Badge, Button, Input } from '@/components/common'
 import { registerSchema } from '@/lib/validation'
 
@@ -14,8 +13,7 @@ export default function RegisterPage() {
     handleSubmit,
     formState: { errors },
   } = useForm({
-    resolver: zodResolver(registerSchema),
-    mode: 'onBlur',
+    schema: registerSchema,
   })
 
   const onSubmit = () => setSubmitted(true)

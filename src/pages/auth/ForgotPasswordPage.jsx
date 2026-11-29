@@ -1,8 +1,7 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowLeft, ArrowRight, CheckCircle2, Mail } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { useForm } from '@/lib/useForm'
+import { ArrowLeft, ArrowRight, CheckCircle2, Mail } from '@/components/common/Icon'
 import { Button, Input } from '@/components/common'
 import { forgotPasswordSchema } from '@/lib/validation'
 
@@ -14,8 +13,7 @@ export default function ForgotPasswordPage() {
     handleSubmit,
     formState: { errors },
   } = useForm({
-    resolver: zodResolver(forgotPasswordSchema),
-    mode: 'onBlur',
+    schema: forgotPasswordSchema,
   })
 
   const onSubmit = (values) => {

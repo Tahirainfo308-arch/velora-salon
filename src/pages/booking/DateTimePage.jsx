@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
-import { ArrowRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3 } from 'lucide-react'
+import { Link, useNavigate, useParams } from '@/lib/router'
+import { ArrowRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3 } from '@/components/common/Icon'
 import { Badge, Button, Card, EmptyState, PageHeader } from '@/components/common'
 import BookingSummary from '@/components/booking/BookingSummary'
 import { emptyBookingDraft, staffAvailability, stylists, timeSlots } from '@/data/booking'

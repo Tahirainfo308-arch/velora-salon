@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from '@/components/common/Motion'
 import {
   BadgeCheck,
   CalendarDays,
@@ -13,7 +13,7 @@ import {
   SlidersHorizontal,
   UserRound,
   X,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import {
   Avatar,
   Button,

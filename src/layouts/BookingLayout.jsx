@@ -1,5 +1,5 @@
-import { Link, Outlet } from 'react-router-dom'
-import { ArrowLeft, Phone } from 'lucide-react'
+import { Link, Outlet } from '@/lib/router'
+import { ArrowLeft, Phone } from '@/components/common/Icon'
 import { Button, Logo } from '@/components/common'
 import BookingStepper from '@/components/layout/BookingStepper'
 

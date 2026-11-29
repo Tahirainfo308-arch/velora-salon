@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
-import { CheckCircle2, Clock3, Mail, MapPin, Phone, Send } from 'lucide-react'
+import { useForm } from '@/lib/useForm'
+import { CheckCircle2, Clock3, Mail, MapPin, Phone, Send } from '@/components/common/Icon'
 import { Badge, Button, Card, FaqAccordion, Input, PageHeader } from '@/components/common'
 import { contactSchema } from '@/lib/validation'
 import SectionIntro from '@/components/landing/SectionIntro'
@@ -50,8 +49,7 @@ export default function ContactPage() {
     reset,
     formState: { errors },
   } = useForm({
-    resolver: zodResolver(contactSchema),
-    mode: 'onBlur',
+    schema: contactSchema,
   })
 
   const onSubmit = (values) => {

@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Outlet } from 'react-router-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { Outlet } from '@/lib/router'
+import { AnimatePresence, motion } from '@/components/common/Motion'
 import AdminSidebar from '@/components/layout/AdminSidebar'
 import AdminTopbar from '@/components/layout/AdminTopbar'
 

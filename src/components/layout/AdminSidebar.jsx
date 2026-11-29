@@ -1,5 +1,5 @@
-import { Link, NavLink } from 'react-router-dom'
-import { ArrowUpRight, ChevronRight, X } from 'lucide-react'
+import { Link, NavLink } from '@/lib/router'
+import { ArrowUpRight, ChevronRight, X } from '@/components/common/Icon'
 import { Avatar, Logo } from '@/components/common'
 import { adminNavGroups } from '@/data/navigation'
 import { cn } from '@/utils/cn'

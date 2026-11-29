@@ -1,4 +1,4 @@
-import { Inbox } from 'lucide-react'
+import { Inbox } from '@/components/common/Icon'
 import { cn } from '@/utils/cn'
 
 export default function EmptyState({

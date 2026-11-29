@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
-import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { Link, useLocation, useNavigate } from '@/lib/router'
+import { AnimatePresence, motion } from '@/components/common/Motion'
 import {
   Bell,
   ChevronRight,
@@ -11,7 +11,7 @@ import {
   Settings,
   UserRound,
   X,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import { Avatar, Badge, Button, Dropdown } from '@/components/common'
 import {
   adminAppointments,

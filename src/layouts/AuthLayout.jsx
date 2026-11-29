@@ -1,5 +1,5 @@
-import { Outlet } from 'react-router-dom'
-import { ShieldCheck, Sparkles, Star } from 'lucide-react'
+import { Outlet } from '@/lib/router'
+import { ShieldCheck, Sparkles, Star } from '@/components/common/Icon'
 import { Badge, Logo } from '@/components/common'
 
 const highlights = [

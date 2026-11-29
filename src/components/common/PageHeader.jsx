@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { motion } from '@/components/common/Motion'
 import { cn } from '@/utils/cn'
 
 export default function PageHeader({ eyebrow, title, description, actions, className }) {

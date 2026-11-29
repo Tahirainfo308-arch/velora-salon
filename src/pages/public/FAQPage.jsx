@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { CalendarDays, CircleHelp, CreditCard, Search, Users } from 'lucide-react'
+import { CalendarDays, CircleHelp, CreditCard, Search, Users } from '@/components/common/Icon'
 import { Card, FaqAccordion, Input, PageHeader } from '@/components/common'
 
 const faqGroups = [

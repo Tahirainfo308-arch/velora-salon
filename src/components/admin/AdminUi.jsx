@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronLeft, ChevronRight } from '@/components/common/Icon'
 import { Badge, Button } from '@/components/common'
 import { cn } from '@/utils/cn'
 

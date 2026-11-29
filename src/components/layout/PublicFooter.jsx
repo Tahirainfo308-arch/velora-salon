@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
+import { Link } from '@/lib/router'
+import { useForm } from '@/lib/useForm'
 import {
   ArrowUpRight,
   CheckCircle2,
@@ -11,7 +10,7 @@ import {
   Mail,
   MapPin,
   Phone,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import { Button, Logo } from '@/components/common'
 import { footerLinkGroups } from '@/data/navigation'
 import { newsletterSchema } from '@/lib/validation'
@@ -31,8 +30,7 @@ export default function PublicFooter() {
     reset,
     formState: { errors },
   } = useForm({
-    resolver: zodResolver(newsletterSchema),
-    mode: 'onBlur',
+    schema: newsletterSchema,
   })
 
   const onSubmit = () => {

@@ -8,7 +8,7 @@ import {
   Phone,
   Sparkles,
   UserRound,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 import { Badge } from '@/components/common'
 import { salons, services, stylists } from '@/data/booking'
 import { formatCurrency, formatDate } from '@/utils/formatters'

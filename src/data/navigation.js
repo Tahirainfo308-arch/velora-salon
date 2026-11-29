@@ -10,7 +10,7 @@ import {
   Sparkles,
   UserRound,
   Users,
-} from 'lucide-react'
+} from '@/components/common/Icon'
 
 export const publicNavLinks = [
   { label: 'Home', to: '/#home' },

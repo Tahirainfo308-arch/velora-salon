@@ -1,6 +1,6 @@
 import { Fragment, useId, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronDown } from 'lucide-react'
+import { AnimatePresence, motion } from '@/components/common/Motion'
+import { ChevronDown } from '@/components/common/Icon'
 import Card from '@/components/common/Card'
 import { cn } from '@/utils/cn'
 

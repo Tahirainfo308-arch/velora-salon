@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight, FileText, ShieldCheck } from 'lucide-react'
+import { Link } from '@/lib/router'
+import { ArrowRight, FileText, ShieldCheck } from '@/components/common/Icon'
 import { Button, Card, PageHeader } from '@/components/common'
 
 const content = {

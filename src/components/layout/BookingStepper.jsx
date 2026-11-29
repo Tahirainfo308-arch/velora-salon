@@ -1,5 +1,5 @@
-import { Link, useLocation } from 'react-router-dom'
-import { Check } from 'lucide-react'
+import { Link, useLocation } from '@/lib/router'
+import { Check } from '@/components/common/Icon'
 import { bookingSteps, emptyBookingDraft } from '@/data/booking'
 import { useLocalStorage } from '@/hooks/useLocalStorage'
 import { cn } from '@/utils/cn'

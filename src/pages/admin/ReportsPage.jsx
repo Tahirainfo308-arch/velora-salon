@@ -14,8 +14,8 @@ import {
   Tooltip,
   XAxis,
   YAxis,
-} from 'recharts'
-import { CalendarRange, Download, TrendingUp, Users } from 'lucide-react'
+} from '@/components/common/Chart'
+import { CalendarRange, Download, TrendingUp, Users } from '@/components/common/Icon'
 import { Button, Card, CardContent, CardHeader, Input } from '@/components/common'
 import { AdminPageHeader, FilterSelect } from '@/components/admin/AdminUi'
 import { bookingTrends, popularServices, retentionData } from '@/data/admin'
@@ -190,8 +190,8 @@ export default function ReportsPage() {
                 <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} tickFormatter={(value) => `$${value / 1000}k`} />
                 <Tooltip content={<ChartTooltip currencyKeys={['revenue', 'target']} />} />
-                <Area type="monotone" dataKey="target" name="Target" stroke="#C6A477" strokeDasharray="5 5" fill="transparent" strokeWidth={2} />
-                <Area type="monotone" dataKey="revenue" name="Revenue" stroke="#542536" fill="#E8D5D2" fillOpacity={0.45} strokeWidth={2.5} />
+                <Area type="monotone" dataKey="target" name="Target" stroke="#FEEC41" strokeDasharray="5 5" fill="transparent" strokeWidth={2} />
+                <Area type="monotone" dataKey="revenue" name="Revenue" stroke="#760031" fill="#FFE3E1" fillOpacity={0.45} strokeWidth={2.5} />
               </AreaChart>
             </ResponsiveContainer>
           </CardContent>
@@ -232,8 +232,8 @@ export default function ReportsPage() {
                 <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <Tooltip content={<ChartTooltip />} />
-                <Line type="monotone" dataKey="bookings" name="Bookings" stroke="#542536" strokeWidth={2.5} dot={false} />
-                <Line type="monotone" dataKey="completed" name="Completed" stroke="#C6A477" strokeWidth={2.5} dot={false} />
+                <Line type="monotone" dataKey="bookings" name="Bookings" stroke="#760031" strokeWidth={2.5} dot={false} />
+                <Line type="monotone" dataKey="completed" name="Completed" stroke="#FEEC41" strokeWidth={2.5} dot={false} />
               </LineChart>
             </ResponsiveContainer>
           </CardContent>
@@ -248,8 +248,8 @@ export default function ReportsPage() {
                 <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <Tooltip content={<ChartTooltip />} />
-                <Bar dataKey="retained" name="Retained" fill="#542536" radius={[6, 6, 0, 0]} />
-                <Bar dataKey="new" name="New" fill="#C6A477" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="retained" name="Retained" fill="#760031" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="new" name="New" fill="#FEEC41" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
@@ -266,7 +266,7 @@ export default function ReportsPage() {
                 <XAxis type="number" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <YAxis type="category" dataKey="name" width={130} axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.6, fontSize: 11 }} />
                 <Tooltip content={<ChartTooltip currencyKeys={['revenue']} />} />
-                <Bar dataKey="bookings" name="Bookings" fill="#542536" radius={[0, 6, 6, 0]} />
+                <Bar dataKey="bookings" name="Bookings" fill="#760031" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
@@ -281,7 +281,7 @@ export default function ReportsPage() {
                 <XAxis dataKey="name" axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} />
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#272323', opacity: 0.45, fontSize: 11 }} tickFormatter={(value) => `$${value / 1000}k`} />
                 <Tooltip content={<ChartTooltip currencyKeys={['revenue']} />} />
-                <Bar dataKey="revenue" name="Revenue" fill="#C6A477" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="revenue" name="Revenue" fill="#FEEC41" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
