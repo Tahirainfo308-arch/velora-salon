@@ -9,14 +9,6 @@ import { services } from '@/data/booking'
 const detailServices = [
   ...services,
   {
-    id: 'calm-spa-ritual',
-    name: 'Calm Spa Ritual',
-    category: 'Spa',
-    duration: '90 min',
-    price: '$180',
-    description: 'A restorative sequence of massage, warmth and stillness.',
-  },
-  {
     id: 'colour-refresh',
     name: 'Colour Refresh',
     category: 'Hair',
@@ -84,6 +76,8 @@ export default function ServicesPage() {
               <img
                 src="/images/service-hair-styling.jpg"
                 alt="Editorial hair styling service in progress"
+                width={800}
+                height={1000}
                 className="aspect-[16/11] w-full rounded-[14px] object-cover"
               />
             </div>
@@ -122,6 +116,9 @@ export default function ServicesPage() {
                       src={category.image}
                       alt={`${category.title} treatment in a professional salon`}
                       loading="lazy"
+                      decoding="async"
+                      width={800}
+                      height={1000}
                       className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                     <span className="absolute left-4 top-4 rounded-pill border border-ivory/40 bg-ivory/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-burgundy">

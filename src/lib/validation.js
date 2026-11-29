@@ -37,3 +37,13 @@ export const onboardingSchema = z.object({
   email: z.string().min(1, 'Email is required').email('Enter a valid email address'),
   city: z.string().min(2, 'Enter your city'),
 })
+
+export const customerDetailsSchema = z.object({
+  name: z.string().min(2, 'Enter your full name'),
+  email: z.string().min(1, 'Email is required').email('Enter a valid email address'),
+  phone: z
+    .string()
+    .min(7, 'Enter a valid phone number')
+    .regex(/^[+()\-\s\d]+$/, 'Use numbers only, with optional + and spaces'),
+  requests: z.string().max(500, 'Please keep your note under 500 characters').optional(),
+})

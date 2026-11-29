@@ -93,14 +93,15 @@ export default function PublicFooter() {
           <p className="text-xs text-ivory/45">© {new Date().getFullYear()} VELORA. All rights reserved.</p>
           <div className="flex items-center gap-3">
             {socialLinks.map(({ label, icon: Icon }) => (
-              <a
+              <span
                 key={label}
-                href="#top"
+                role="img"
                 aria-label={label}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 text-ivory/60 transition-colors hover:border-champagne hover:text-ivory"
+                title={`${label} · demo only`}
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 text-ivory/60"
               >
                 <Icon className="h-4 w-4" />
-              </a>
+              </span>
             ))}
           </div>
         </div>

@@ -30,8 +30,19 @@ const RANGE_OPTIONS = [
   { value: 'custom', label: 'Custom range' },
 ]
 
-function sliceByRange(data, range) {
-  if (range === 'custom') return data
+const MONTH_LABELS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+function sliceByRange(data, range, customStart, customEnd) {
+  if (range === 'custom') {
+    const start = customStart ? customStart.slice(0, 7) : ''
+    const end = customEnd ? customEnd.slice(0, 7) : ''
+    return data.filter((item) => {
+      const month = MONTH_LABELS.indexOf(item.month)
+      if (month < 0) return false
+      const period = `2026-${String(month + 1).padStart(2, '0')}`
+      return (!start || period >= start) && (!end || period <= end)
+    })
+  }
   const count = range === '7' ? 3 : range === '30' ? 4 : 6
   return data.slice(-count)
 }
@@ -55,9 +66,18 @@ export default function ReportsPage() {
   const [customStart, setCustomStart] = useState('2026-11-01')
   const [customEnd, setCustomEnd] = useState('2026-11-27')
 
-  const revenue = useMemo(() => sliceByRange(revenueData, range), [range])
-  const bookings = useMemo(() => sliceByRange(bookingTrends, range), [range])
-  const retention = useMemo(() => sliceByRange(retentionData, range), [range])
+  const revenue = useMemo(
+    () => sliceByRange(revenueData, range, customStart, customEnd),
+    [range, customStart, customEnd],
+  )
+  const bookings = useMemo(
+    () => sliceByRange(bookingTrends, range, customStart, customEnd),
+    [range, customStart, customEnd],
+  )
+  const retention = useMemo(
+    () => sliceByRange(retentionData, range, customStart, customEnd),
+    [range, customStart, customEnd],
+  )
   const services = useMemo(() => popularServices.map((item) => ({ ...item })), [])
   const staff = useMemo(() => staffPerformance.map((item) => ({ ...item })), [])
 

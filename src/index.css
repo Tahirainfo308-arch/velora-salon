@@ -64,10 +64,24 @@ textarea {
   }
 
   .field-control {
-    @apply w-full rounded-control border border-charcoal/15 bg-white px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 transition-colors focus:border-champagne focus:outline-none focus:ring-2 focus:ring-champagne/20 disabled:cursor-not-allowed disabled:bg-ivory;
+    @apply w-full rounded-control border border-charcoal/15 bg-white px-4 py-3 text-base text-charcoal placeholder:text-charcoal/40 transition-colors focus:border-champagne focus:outline-none focus:ring-2 focus:ring-champagne/20 disabled:cursor-not-allowed disabled:bg-ivory sm:text-sm;
   }
 
   .divider {
     @apply h-px w-full bg-charcoal/10;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
   }
 }

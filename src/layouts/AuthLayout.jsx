@@ -26,7 +26,7 @@ export default function AuthLayout() {
       <aside className="relative hidden overflow-hidden bg-burgundy px-12 py-12 text-ivory lg:flex lg:flex-col lg:justify-between">
         <img
           src="/images/salon-interior.jpg"
-          alt="Refined salon interior"
+          alt=""
           aria-hidden="true"
           className="absolute inset-0 h-full w-full object-cover opacity-25"
         />

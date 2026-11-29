@@ -148,6 +148,8 @@ export default function FeaturesPage() {
               <img
                 src="/images/salon-studio.jpg"
                 alt="Refined salon interior with styled workstations"
+                width={1200}
+                height={800}
                 className="aspect-[16/11] w-full rounded-[14px] object-cover"
               />
             </div>
@@ -193,6 +195,9 @@ export default function FeaturesPage() {
                         src={story.image}
                         alt={`${story.title} in a refined salon setting`}
                         loading="lazy"
+                        decoding="async"
+                        width={story.image.includes('hero-beauty-portrait') ? 1000 : 1200}
+                        height={story.image.includes('hero-beauty-portrait') ? 1250 : 800}
                         className="aspect-[5/4] w-full object-cover"
                       />
                       <span className="absolute bottom-5 left-5 inline-flex h-10 w-10 items-center justify-center rounded-full border border-ivory/50 bg-ivory/90 text-burgundy">

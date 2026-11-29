@@ -133,13 +133,12 @@ export default function AdminServicesPage() {
   }
 
   const toggleStaff = (name) => {
-    setForm((current) => {
-      const assignedStaff = current.assignedStaff.includes(name)
-        ? current.assignedStaff.filter((item) => item !== name)
-        : [...current.assignedStaff, name]
-      return { ...current, assignedStaff }
-    })
+    const assignedStaff = form.assignedStaff.includes(name)
+      ? form.assignedStaff.filter((item) => item !== name)
+      : [...form.assignedStaff, name]
+    setForm((current) => ({ ...current, assignedStaff }))
     setErrors((current) => {
+      if (!assignedStaff.length) return { ...current, assignedStaff: 'Assign at least one staff member.' }
       if (!current.assignedStaff) return current
       const next = { ...current }
       delete next.assignedStaff
@@ -298,7 +297,9 @@ export default function AdminServicesPage() {
                       key={item}
                       type="button"
                       onClick={() => setCategory(item)}
+                      aria-pressed={active}
                       className={cn(
+
                         'rounded-full border px-4 py-2 text-xs font-medium transition-colors',
                         active
                           ? 'border-burgundy bg-burgundy text-white'

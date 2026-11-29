@@ -30,7 +30,7 @@ export default function LoginPage() {
       </p>
 
       {submitted && (
-        <div className="mt-6">
+        <div className="mt-6" aria-live="polite" role="status">
           <Badge tone="success" dot>
             Validation passed — authentication is not connected in this phase
           </Badge>

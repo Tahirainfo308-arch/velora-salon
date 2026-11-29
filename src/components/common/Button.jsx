@@ -10,14 +10,15 @@ const variants = {
   outline:
     'border border-charcoal/15 bg-white text-charcoal hover:border-champagne hover:bg-ivory active:translate-y-px',
   ghost: 'text-charcoal/70 hover:bg-charcoal/5 hover:text-charcoal',
+  ghostLight: 'border border-ivory/20 text-ivory hover:bg-ivory/10 hover:text-ivory',
   gold: 'bg-champagne text-white shadow-soft hover:bg-champagne-dark hover:shadow-lift',
 }
 
 const sizes = {
-  sm: 'h-9 px-4 text-xs',
+  sm: 'h-10 px-4 text-xs sm:h-9',
   md: 'h-11 px-5 text-sm',
   lg: 'h-12 px-7 text-sm',
-  icon: 'h-10 w-10',
+  icon: 'h-11 w-11 sm:h-10 sm:w-10',
 }
 
 const Button = forwardRef(function Button(

@@ -29,6 +29,9 @@ export default function ServicesSection() {
                     src={service.image}
                     alt={`${service.title} treatment in a professional salon`}
                     loading="lazy"
+                    decoding="async"
+                    width={800}
+                    height={1000}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <span className="absolute left-4 top-4 rounded-pill border border-ivory/40 bg-ivory/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-burgundy">

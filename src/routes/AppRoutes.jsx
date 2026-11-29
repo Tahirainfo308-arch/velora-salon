@@ -10,6 +10,7 @@ import PricingPage from '@/pages/public/PricingPage'
 import AboutPage from '@/pages/public/AboutPage'
 import ContactPage from '@/pages/public/ContactPage'
 import FAQPage from '@/pages/public/FAQPage'
+import LegalPage from '@/pages/public/LegalPage'
 import LoginPage from '@/pages/auth/LoginPage'
 import RegisterPage from '@/pages/auth/RegisterPage'
 import ForgotPasswordPage from '@/pages/auth/ForgotPasswordPage'
@@ -30,6 +31,7 @@ import SalonSelectionPage from '@/pages/booking/SalonSelectionPage'
 import SelectServicePage from '@/pages/booking/SelectServicePage'
 import SelectStaffPage from '@/pages/booking/SelectStaffPage'
 import DateTimePage from '@/pages/booking/DateTimePage'
+import CustomerDetailsPage from '@/pages/booking/CustomerDetailsPage'
 import BookingConfirmationPage from '@/pages/booking/BookingConfirmationPage'
 import NotFoundPage from '@/pages/NotFoundPage'
 
@@ -44,6 +46,8 @@ export default function AppRoutes() {
         <Route path="about" element={<AboutPage />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="faq" element={<FAQPage />} />
+        <Route path="terms" element={<LegalPage type="terms" />} />
+        <Route path="privacy" element={<LegalPage type="privacy" />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
 
@@ -67,6 +71,7 @@ export default function AppRoutes() {
         <Route path="expenses" element={<ExpensesPage />} />
         <Route path="reports" element={<ReportsPage />} />
         <Route path="settings" element={<SettingsPage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Route>
 
       <Route path="book" element={<BookingLayout />}>
@@ -74,7 +79,9 @@ export default function AppRoutes() {
         <Route path=":salonId/services" element={<SelectServicePage />} />
         <Route path=":salonId/staff" element={<SelectStaffPage />} />
         <Route path=":salonId/date-time" element={<DateTimePage />} />
+        <Route path=":salonId/details" element={<CustomerDetailsPage />} />
         <Route path=":salonId/confirm" element={<BookingConfirmationPage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
   )

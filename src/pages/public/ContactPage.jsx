@@ -122,7 +122,7 @@ export default function ContactPage() {
 
             <Card className="p-7 sm:p-9">
               {submitted ? (
-                <div className="flex min-h-[420px] flex-col items-center justify-center text-center">
+                <div className="flex min-h-[420px] flex-col items-center justify-center text-center" aria-live="polite" role="status">
                   <span className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
                     <CheckCircle2 className="h-7 w-7" />
                   </span>

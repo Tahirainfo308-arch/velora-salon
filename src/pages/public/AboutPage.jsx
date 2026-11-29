@@ -90,6 +90,8 @@ export default function AboutPage() {
               <img
                 src="/images/salon-interior.jpg"
                 alt="Serene boutique salon interior"
+                width={1200}
+                height={800}
                 className="aspect-[16/11] w-full rounded-[14px] object-cover"
               />
             </div>
@@ -114,6 +116,9 @@ export default function AboutPage() {
                 src="/images/hero-beauty-portrait.jpg"
                 alt="Stylist perfecting a client's signature look"
                 loading="lazy"
+                decoding="async"
+                width={1000}
+                height={1250}
                 className="aspect-[5/4] w-full object-cover"
               />
             </div>
@@ -203,12 +208,18 @@ export default function AboutPage() {
                 src="/images/salon-studio.jpg"
                 alt="Bright salon studio with refined finishes"
                 loading="lazy"
+                decoding="async"
+                width={1200}
+                height={800}
                 className="aspect-[4/5] w-full rounded-card border border-charcoal/10 object-cover"
               />
               <img
                 src="/images/service-skincare.jpg"
                 alt="Skincare treatment prepared in a calm setting"
                 loading="lazy"
+                decoding="async"
+                width={800}
+                height={1000}
                 className="mt-10 aspect-[4/5] w-full rounded-card border border-charcoal/10 object-cover"
               />
             </div>

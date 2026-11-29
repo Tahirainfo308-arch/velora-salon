@@ -39,8 +39,9 @@ export default function SettingsPage() {
   const [tab, setTab] = useState('profile')
   const [saved, setSaved] = useState(false)
   const [account, setAccount] = useState({
-    name: salonSettings.ownerName,
-    email: salonSettings.email,
+    name: settings.ownerName,
+    email: settings.email,
+    phone: settings.phone,
     password: '',
     confirmPassword: '',
   })
@@ -77,6 +78,7 @@ export default function SettingsPage() {
       ...current,
       ownerName: account.name,
       email: account.email,
+      phone: account.phone,
     }))
     setSaved(true)
   }
@@ -120,7 +122,7 @@ export default function SettingsPage() {
 
         <div className="space-y-6">
           {saved && (
-            <div className="rounded-control border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+            <div className="rounded-control border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700" aria-live="polite" role="status">
               Settings saved successfully.
             </div>
           )}
@@ -132,7 +134,7 @@ export default function SettingsPage() {
                 <Input label="Salon name" value={settings.salonName} onChange={(event) => updateSettings('salonName', event.target.value)} />
                 <Input label="Owner name" value={account.name} onChange={(event) => setAccount((c) => ({ ...c, name: event.target.value }))} />
                 <Input label="Email" type="email" value={account.email} onChange={(event) => setAccount((c) => ({ ...c, email: event.target.value }))} />
-                <Input label="Phone" value={settings.phone} onChange={(event) => updateSettings('phone', event.target.value)} />
+                <Input label="Phone" value={account.phone} onChange={(event) => setAccount((c) => ({ ...c, phone: event.target.value }))} />
                 <div className="sm:col-span-2">
                   <label htmlFor="salon-address" className="field-label">Address</label>
                   <textarea id="salon-address" rows={3} value={settings.address} onChange={(event) => updateSettings('address', event.target.value)} className="field-control resize-none" />
@@ -166,7 +168,7 @@ export default function SettingsPage() {
                   ]}
                 />
                 <Input label="Business email" type="email" value={account.email} onChange={(event) => setAccount((c) => ({ ...c, email: event.target.value }))} />
-                <Input label="Business phone" value={settings.phone} onChange={(event) => updateSettings('phone', event.target.value)} />
+                <Input label="Business phone" value={account.phone} onChange={(event) => setAccount((c) => ({ ...c, phone: event.target.value }))} />
               </CardContent>
             </Card>
           )}

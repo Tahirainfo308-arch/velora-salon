@@ -39,7 +39,19 @@ export default function Table({
           {data.map((row, rowIndex) => (
             <tr
               key={rowKey(row, rowIndex)}
-              onClick={() => onRowClick?.(row)}
+              onClick={onRowClick ? () => onRowClick(row) : undefined}
+              onKeyDown={
+                onRowClick
+                  ? (event) => {
+                      if (event.key === 'Enter' || event.key === ' ') {
+                        event.preventDefault()
+                        onRowClick(row)
+                      }
+                    }
+                  : undefined
+              }
+              tabIndex={onRowClick ? 0 : undefined}
+              role={onRowClick ? 'button' : undefined}
               className={cn(
                 'border-b border-charcoal/5 transition-colors last:border-b-0',
                 onRowClick && 'cursor-pointer hover:bg-ivory/70',

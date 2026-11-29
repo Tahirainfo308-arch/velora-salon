@@ -40,7 +40,7 @@ export default function RegisterPage() {
       </p>
 
       {submitted && (
-        <div className="mt-6">
+        <div className="mt-6" aria-live="polite" role="status">
           <Badge tone="success" dot>
             Details validated — account creation is not connected yet
           </Badge>
@@ -89,11 +89,11 @@ export default function RegisterPage() {
             />
             <span>
               I agree to the{' '}
-              <Link to="/faq" className="font-medium text-burgundy hover:text-burgundy-dark">
+              <Link to="/terms" className="font-medium text-burgundy hover:text-burgundy-dark">
                 terms of service
               </Link>{' '}
               and{' '}
-              <Link to="/faq" className="font-medium text-burgundy hover:text-burgundy-dark">
+              <Link to="/privacy" className="font-medium text-burgundy hover:text-burgundy-dark">
                 privacy policy
               </Link>
               .

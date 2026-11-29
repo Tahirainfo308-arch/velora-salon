@@ -23,6 +23,9 @@ export default function HowItWorksSection() {
                     src={step.image}
                     alt={`${step.title} illustrated with salon photography`}
                     loading="lazy"
+                    decoding="async"
+                    width={step.image.includes('hero-beauty-portrait') ? 1000 : 1200}
+                    height={step.image.includes('hero-beauty-portrait') ? 1250 : 800}
                     className="h-full w-full object-cover"
                   />
                   <span className="absolute left-4 top-4 rounded-pill border border-ivory/40 bg-ivory/90 px-3 py-1 text-[10px] font-semibold tracking-[0.14em] text-burgundy">

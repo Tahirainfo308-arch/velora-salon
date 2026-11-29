@@ -169,7 +169,7 @@ export default function AppointmentsPage() {
           (dateFilter === 'all' || item.date === dateFilter)
         )
       })
-      .sort((a, b) => `${a.date} ${pad(timeToMinutes(a.time))}`.localeCompare(`${b.date} ${pad(timeToMinutes(b.time))}`))
+      .sort((a, b) => a.date.localeCompare(b.date) || timeToMinutes(a.time) - timeToMinutes(b.time))
   }, [appointments, query, statusFilter, staffFilter, dateFilter])
 
   const pageCount = Math.ceil(filtered.length / PAGE_SIZE)

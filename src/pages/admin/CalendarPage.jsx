@@ -15,6 +15,7 @@ import { useLocalStorage } from '@/hooks/useLocalStorage'
 import { formatCurrency, formatDate, formatTime } from '@/utils/formatters'
 import { cn } from '@/utils/cn'
 import {
+  ArrowRight,
   CalendarClock,
   CalendarDays,
   CalendarRange,
@@ -266,7 +267,57 @@ export default function CalendarPage() {
 
   const renderMonth = () => (
     <>
-      <div className="hidden grid-cols-7 border-b border-charcoal/10 lg:grid">
+      <div className="lg:hidden">
+        {days
+          .filter((date) => toLocalISO(date).slice(0, 7) === visibleDate.slice(0, 7))
+          .map((date) => {
+            const key = toLocalISO(date)
+            const dayAppointments = appointmentsByDay.get(key) || []
+            if (!dayAppointments.length) return null
+            return (
+              <div key={key} className="flex items-center gap-3 border-b border-charcoal/10 p-4">
+                <div className="flex h-11 w-11 shrink-0 flex-col items-center justify-center rounded-control bg-rose/50 text-burgundy">
+                  <span className="text-[10px] uppercase tracking-[0.12em]">
+                    {new Intl.DateTimeFormat('en-US', { weekday: 'short' }).format(date)}
+                  </span>
+                  <span className="font-display text-lg leading-none">{date.getDate()}</span>
+                </div>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-medium text-charcoal">
+                    {dayAppointments.length} {dayAppointments.length === 1 ? 'appointment' : 'appointments'}
+                  </p>
+                  <p className="truncate text-xs text-charcoal/55">
+                    {dayAppointments.map((item) => item.service).join(' · ')}
+                  </p>
+                </div>
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="icon"
+                  aria-label={`View ${displayDate(key)}`}
+                  onClick={() => {
+                    setVisibleDate(key)
+                    setView('day')
+                  }}
+                  leftIcon={ArrowRight}
+                />
+              </div>
+            )
+          })}
+        {!days.some(
+          (date) =>
+            toLocalISO(date).slice(0, 7) === visibleDate.slice(0, 7) &&
+            (appointmentsByDay.get(toLocalISO(date)) || []).length,
+        ) && (
+          <EmptyState
+            icon={CalendarDays}
+            title="No appointments this month"
+            description="Use the add button to create your first appointment."
+          />
+        )}
+      </div>
+      <div className="hidden lg:block">
+      <div className="grid grid-cols-7 border-b border-charcoal/10">
         {WEEKDAYS.map((day) => (
           <div
             key={day}
@@ -276,7 +327,7 @@ export default function CalendarPage() {
           </div>
         ))}
       </div>
-      <div className="grid grid-cols-2 border-charcoal/10 sm:grid-cols-4 lg:grid-cols-7">
+      <div className="grid grid-cols-7 border-charcoal/10">
         {days.map((date) => {
           const key = toLocalISO(date)
           const dayAppointments = appointmentsByDay.get(key) || []
@@ -354,6 +405,7 @@ export default function CalendarPage() {
             </div>
           )
         })}
+      </div>
       </div>
     </>
   )
@@ -466,6 +518,7 @@ export default function CalendarPage() {
                   variant={view === value ? 'primary' : 'ghost'}
                   leftIcon={Icon}
                   onClick={() => setView(value)}
+                  aria-pressed={view === value}
                 >
                   {label}
                 </Button>

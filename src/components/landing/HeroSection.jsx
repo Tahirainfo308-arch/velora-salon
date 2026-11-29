@@ -82,6 +82,9 @@ export default function HeroSection() {
             <img
               src="/images/hero-beauty-portrait.jpg"
               alt="Client receiving a signature hair styling service in a refined salon"
+              width="1000"
+              height="1250"
+              fetchPriority="high"
               className="aspect-[4/5] w-full rounded-[14px] object-cover"
             />
           </div>
