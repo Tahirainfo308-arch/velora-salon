@@ -3,8 +3,8 @@ import { cn } from '@/utils/cn'
 const tones = {
   neutral: 'border-charcoal/10 bg-charcoal/5 text-charcoal/65',
   burgundy: 'border-burgundy/15 bg-burgundy/10 text-burgundy',
-  gold: 'border-champagne/30 bg-champagne/15 text-champagne-dark',
-  rose: 'border-rose bg-rose/60 text-burgundy',
+  gold: 'border-sunshine/70 bg-sunshine/25 text-[#6B4A00]',
+  rose: 'border-coral/25 bg-rose text-burgundy',
   success: 'border-emerald-200 bg-emerald-50 text-emerald-700',
   warning: 'border-amber-200 bg-amber-50 text-amber-700',
   danger: 'border-red-200 bg-red-50 text-red-700',

@@ -40,7 +40,7 @@ export default function BookingSummary({ draft, title = 'Your selection', action
           {title}
         </Badge>
         <span className="inline-flex items-center gap-1.5 text-[11px] text-ivory/65">
-          <Check className="h-3.5 w-3.5 text-champagne-light" /> Demo
+          <Check className="h-3.5 w-3.5 text-champagne-light" /> VELORA
         </span>
       </div>
 
@@ -73,7 +73,7 @@ export default function BookingSummary({ draft, title = 'Your selection', action
           {service ? formatCurrency(service.priceValue) : '—'}
         </span>
       </div>
-      <p className="mt-2 text-[11px] text-ivory/60">No payment is taken in this demo.</p>
+      <p className="mt-2 text-[11px] text-ivory/60">Your reservation is held for your visit.</p>
 
       {action && <div className="mt-8">{action}</div>}
     </aside>

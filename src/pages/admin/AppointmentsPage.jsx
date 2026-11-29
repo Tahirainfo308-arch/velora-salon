@@ -375,7 +375,7 @@ export default function AppointmentsPage() {
       <AdminPageHeader
         eyebrow="Admin / Bookings"
         title="Appointments"
-        description="The central book for every client visit, service and team member."
+        description="Manage every client visit, service and team assignment from a single book."
         actions={
           <>
             <Button

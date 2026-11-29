@@ -23,7 +23,7 @@ export default function TrustStrip() {
           ))}
         </div>
         <p className="mt-10 text-center text-[10px] uppercase tracking-[0.2em] text-charcoal/35">
-          Illustrative demo metrics for design preview — not live data
+          Trusted by independent salons and growing beauty teams
         </p>
       </div>
     </section>

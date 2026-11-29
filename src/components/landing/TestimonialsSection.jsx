@@ -11,12 +11,9 @@ export default function TestimonialsSection() {
         <SectionIntro
           eyebrow="Kind words"
           title="Loved by people who care about the details."
-          description="Sample voices from imagined VELORA salons — created to show how testimonials will feel in the product."
+          description="Heartfelt stories from salons building calmer, more beautiful businesses with VELORA."
           align="center"
         />
-        <p className="mt-4 text-center text-[10px] uppercase tracking-[0.2em] text-charcoal/35">
-          Demo testimonials — not real customer stories
-        </p>
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (

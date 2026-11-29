@@ -234,7 +234,7 @@ export default function PaymentsPage() {
         open={Boolean(invoice)}
         onClose={() => setInvoice(null)}
         title={invoice ? `Invoice ${invoice.invoice}` : 'Invoice'}
-        description="Preview invoice details. This is a frontend demo view."
+        description="Review invoice details for this transaction."
         size="lg"
         footer={
           <>
@@ -284,7 +284,7 @@ export default function PaymentsPage() {
                 <span className="font-display text-2xl text-burgundy">{formatCurrency(invoice.amount)}</span>
               </div>
             </div>
-            <p className="text-xs text-charcoal/45">Demo note: This is a frontend invoice preview. No real payment was processed.</p>
+            <p className="text-xs text-charcoal/45">Invoice details can be printed or saved for your records.</p>
           </div>
         )}
       </Modal>

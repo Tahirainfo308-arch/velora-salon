@@ -372,7 +372,7 @@ export default function ClientsPage() {
       <AdminPageHeader
         eyebrow="Admin / Clients"
         title="Clients"
-        description="A refined directory of the people who make your salon possible."
+        description="Manage client profiles, visit history and preferences in one place."
         actions={
           <Button leftIcon={Plus} onClick={openCreate}>
             Add client
@@ -594,7 +594,7 @@ export default function ClientsPage() {
         open={Boolean(clientToDelete)}
         onClose={() => setDeleteId(null)}
         title="Delete client?"
-        description="This removes the client from the local directory."
+        description="This removes the client from your workspace."
         footer={
           <>
             <Button variant="outline" onClick={() => setDeleteId(null)}>

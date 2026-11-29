@@ -493,7 +493,7 @@ export default function CalendarPage() {
       <AdminPageHeader
         eyebrow="Admin / Workspace"
         title="Calendar"
-        description="A spacious visual view of availability, recurring rituals and team schedules."
+        description="Plan appointments and team availability across month, week and day views."
         actions={
           <>
             <Button variant="outline" leftIcon={CalendarDays} onClick={() => setVisibleDate(today)}>

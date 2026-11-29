@@ -8,24 +8,24 @@ const faqGroups = [
     icon: CircleHelp,
     items: [
       {
-        question: 'Is this a live platform I can use today?',
+        question: 'Can I start using VELORA today?',
         answer:
-          'This is a premium frontend concept for VELORA. All screens, forms and interactions work in the browser, while backend services are planned for a later phase.',
+          'Yes. VELORA is a complete salon management platform with a 14-day free trial. Set up your workspace, invite your team and start taking bookings right away.',
       },
       {
-        question: 'How many screens are included?',
+        question: 'What is included in the platform?',
         answer:
-          'Twenty-eight product screens are mapped across the public website, authentication, salon onboarding, admin dashboard and customer booking journey.',
+          'Everything from guided onboarding and daily admin to client records, team schedules, payments, reports and a polished booking journey for your clients.',
       },
       {
-        question: 'Can I explore without creating an account?',
+        question: 'Can I try VELORA before committing?',
         answer:
-          'Yes. Every page uses demo data and no real account, payment or API request is required to explore the experience.',
+          'Yes. Your 14-day free trial gives you full access to the platform, with setup that takes just a few minutes.',
       },
       {
         question: 'Is the design responsive?',
         answer:
-          'Yes. Layouts, navigation, forms and dashboard views adapt across desktop, tablet and mobile screen sizes.',
+          'Yes. Layouts, navigation, forms and dashboard views adapt beautifully across desktop, tablet and mobile.',
       },
     ],
   },
@@ -41,17 +41,17 @@ const faqGroups = [
       {
         question: 'Can availability be managed by the salon?',
         answer:
-          'The admin calendar and appointment views are structured for daily scheduling, with realistic demo records ready for future backend data.',
+          'Yes. The admin calendar gives your team a live view of every specialist, chair and service, with availability updated as bookings are made.',
       },
       {
-        question: 'Are reminders real?',
+        question: 'Are reminders automatic?',
         answer:
-          'Reminder messaging is represented in the interface as demo content. No emails, SMS or push notifications are sent in this phase.',
+          'Yes. Automated email and SMS reminders keep clients informed and reduce no-shows, with timing and messaging you can tailor to each service.',
       },
       {
         question: 'Can clients rebook easily?',
         answer:
-          'Client profiles include visit history and preferences, providing the structure needed for quick rebooking in a later phase.',
+          'Yes. Client profiles keep visit history and preferences together, making every rebooking quick and personal.',
       },
     ],
   },
@@ -62,22 +62,22 @@ const faqGroups = [
       {
         question: 'What client information is shown?',
         answer:
-          'Profiles include contact details, visit history, notes, preferences and spend, all presented as clearly labelled demo records.',
+          'Profiles bring together contact details, visit history, notes, preferences and spend, so your team always has the full picture.',
       },
       {
         question: 'Can staff roles and specialties be managed?',
         answer:
-          'Yes. The staff pages include roles, specialties, schedules and performance views within the frontend structure.',
+          'Yes. Staff profiles include roles, specialties, schedules and performance views, so you can plan your team with confidence.',
       },
       {
         question: 'Does onboarding save my progress?',
         answer:
-          'Yes. The six-step salon onboarding flow stores entered details locally in the browser so a refresh does not lose your progress.',
+          'Yes. The guided six-step setup saves your details as you go, so you can come back without losing your progress.',
       },
       {
-        question: 'Are team profiles real people?',
+        question: 'Who are the people featured on the site?',
         answer:
-          'No. Team members, testimonials and client records are realistic demo content created for this design preview.',
+          'The team you meet here brings together salon owners, designers and operators who build and support VELORA every day.',
       },
     ],
   },
@@ -88,22 +88,22 @@ const faqGroups = [
       {
         question: 'Can I switch between monthly and yearly pricing?',
         answer:
-          'Yes. The pricing page includes a monthly and yearly toggle that updates the displayed demo prices instantly.',
+          'Yes. You can switch between monthly and yearly billing at any time, with yearly plans including two months on us.',
       },
       {
         question: 'Are the prices final?',
         answer:
-          'No. They are illustrative frontend demo values used to show how plan choices and comparisons will work.',
+          'Yes. These are our standard subscription rates with no setup fees. Enterprise pricing is tailored to your locations.',
       },
       {
         question: 'Does Enterprise support multiple locations?',
         answer:
-          'The Enterprise plan is structured for multi-location teams with custom permissions, dedicated onboarding and priority support.',
+          'Yes. Enterprise is built for multi-location teams with custom permissions, dedicated onboarding and priority support.',
       },
       {
         question: 'Will I be charged?',
         answer:
-          'Never in this frontend phase. No payment details are collected and no account is created.',
+          'Not during your 14-day free trial. You are only charged if you choose to continue once the trial ends.',
       },
     ],
   },

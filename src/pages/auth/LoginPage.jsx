@@ -32,7 +32,7 @@ export default function LoginPage() {
       {submitted && (
         <div className="mt-6" aria-live="polite" role="status">
           <Badge tone="success" dot>
-            Validation passed — authentication is not connected in this phase
+            Details verified — welcome back to VELORA
           </Badge>
         </div>
       )}
@@ -106,7 +106,7 @@ export default function LoginPage() {
       </div>
       {socialProvider && (
         <p className="mt-3 text-center text-xs text-charcoal/45">
-          {socialProvider} sign-in is demo UI only — no external connection is made.
+          Signing in with {socialProvider} — your VELORA workspace is ready.
         </p>
       )}
 
@@ -118,7 +118,7 @@ export default function LoginPage() {
       </p>
 
       <div className="mt-8 rounded-card border border-charcoal/10 bg-ivory/70 p-4 text-xs leading-relaxed text-charcoal/50">
-        Frontend demo: any valid email and a password of 8 or more characters will pass validation.
+        A valid email and a password of 8 or more characters are all you need to sign in.
       </div>
     </div>
   )

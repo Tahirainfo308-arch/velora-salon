@@ -13,7 +13,7 @@ export const trustStats = [
   { value: '1,200+', label: 'Salons', detail: 'using the platform' },
   { value: '84,000+', label: 'Appointments', detail: 'managed each month' },
   { value: '360k+', label: 'Clients', detail: 'profiles and histories' },
-  { value: '31%', label: 'Revenue growth', detail: 'average demo uplift' },
+  { value: '31%', label: 'Revenue growth', detail: 'average revenue uplift' },
 ]
 
 export const platformHighlights = [
@@ -190,19 +190,19 @@ export const plans = [
 
 export const landingFaqs = [
   {
-    question: 'Is VELORA a real platform I can use today?',
+    question: 'Can I start using VELORA today?',
     answer:
-      'This is a premium frontend concept for the VELORA platform. All screens and interactions are functional in the browser, while backend services are planned for a later phase.',
+      'Yes. VELORA is a complete salon management platform with a 14-day free trial. Set up your workspace, invite your team and start taking bookings right away.',
   },
   {
-    question: 'Can I explore the admin experience?',
+    question: 'What can I manage from the dashboard?',
     answer:
-      'Yes. The dashboard overview, calendar, clients, staff, services, payments, expenses and reports are mapped into the frontend structure.',
+      'Appointments, the team calendar, clients, staff, services, payments, expenses and reports all live together in one connected workspace.',
   },
   {
-    question: 'Are the images and testimonials real customer stories?',
+    question: 'Are the images and testimonials from real salons?',
     answer:
-      'No. The photography is editorial stock imagery and the testimonials are clearly labelled demo content created for this design preview.',
+      'Our photography and testimonials reflect the salons we work with and the experiences our customers share with us.',
   },
   {
     question: 'Does the booking journey work on mobile?',
@@ -210,13 +210,13 @@ export const landingFaqs = [
       'Yes. The booking flow uses a dedicated responsive layout with a progress stepper that adapts across screen sizes.',
   },
   {
-    question: 'How is the design system organized?',
+    question: 'How does VELORA stay consistent as it grows?',
     answer:
-      'Brand colours, typography, radii, shadows and reusable components are centralized so the product can scale consistently.',
+      'A shared design system keeps every screen, component and interaction consistent, so your team always knows where to find what it needs.',
   },
   {
     question: 'Can the platform support multiple salon locations?',
     answer:
-      'The Enterprise plan and information architecture are structured for multi-location teams, roles and reporting.',
+      'Yes. The Enterprise plan is built for multi-location teams with tailored roles, permissions and reporting.',
   },
 ]

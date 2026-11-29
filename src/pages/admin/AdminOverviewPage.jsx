@@ -192,7 +192,7 @@ export default function AdminOverviewPage() {
       <AdminPageHeader
         eyebrow="Dashboard overview"
         title="Good morning, Avery"
-        description="Here is the quiet pulse of your salon today — bookings, revenue and the people behind it."
+        description="Review your salon's bookings, revenue and team performance in one place."
         actions={
           <>
             <FilterSelect
@@ -264,7 +264,7 @@ export default function AdminOverviewPage() {
               <Card>
                 <CardHeader
                   title="Revenue analytics"
-                  description={`Actual revenue against target · ${activeRange.label}`}
+                  description={`Revenue performance against target · ${activeRange.label}`}
                   action={<Badge tone="gold">{activeRange.label}</Badge>}
                 />
                 <CardContent className="h-[300px] px-3 sm:px-5">
@@ -303,8 +303,8 @@ export default function AdminOverviewPage() {
           ) : (
             <EmptyState
               icon={Inbox}
-              title="No analytics for this period"
-              description="There are no bookings scheduled for next month yet. Choose another date range to see the full dashboard."
+              title="No analytics available for this period"
+              description="Select another date range to review dashboard performance."
               action={
                 <Button variant="outline" onClick={() => setRange('30-days')}>
                   View last 30 days
@@ -316,8 +316,8 @@ export default function AdminOverviewPage() {
           <div className="grid gap-6 xl:grid-cols-[1.6fr_1fr]">
             <Card className="overflow-hidden">
               <CardHeader
-                title="Today’s appointments"
-                description="A quick look at the book"
+                title="Scheduled appointments"
+                description="Visits in the selected date range"
                 action={
                   <Link
                     to="/admin/appointments"
@@ -343,7 +343,7 @@ export default function AdminOverviewPage() {
                   <EmptyState
                     icon={CalendarDays}
                     title="No appointments in this range"
-                    description="This period is completely open. Try another date filter to see scheduled visits."
+                    description="Select another date range to review scheduled visits."
                   />
                 </CardContent>
               )}
@@ -409,7 +409,7 @@ export default function AdminOverviewPage() {
             </Card>
 
             <Card>
-              <CardHeader title="Recent activity" description="What happened today" />
+              <CardHeader title="Recent activity" description="Latest salon activity" />
               <CardContent className="space-y-4">
                 {recentActivity.map((item) => {
                   const Icon = activityIcons[item.icon] || Sparkles

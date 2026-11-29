@@ -47,8 +47,8 @@ export default function PublicFooter() {
           <div>
             <Logo inverted to="/#home" />
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-ivory/60">
-              A refined operating system for modern salons — appointments, clients, payments and
-              growth, composed in one calm workspace.
+              The operating system for modern salons — appointments, clients, payments and growth
+              in one refined workspace.
             </p>
             <div className="mt-7 space-y-3 text-sm text-ivory/60">
               <p className="flex items-center gap-3">
@@ -97,7 +97,7 @@ export default function PublicFooter() {
                 key={label}
                 role="img"
                 aria-label={label}
-                title={`${label} · demo only`}
+                title={label}
                 className="flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 text-ivory/60"
               >
                 <Icon className="h-4 w-4" />
@@ -111,7 +111,7 @@ export default function PublicFooter() {
         <div className="container-shell flex flex-col gap-5 py-8 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="font-display text-lg">Notes from the atelier</p>
-            <p className="mt-1 text-xs text-ivory/50">Quiet product updates, twice a month.</p>
+            <p className="mt-1 text-xs text-ivory/50">Product news and salon insights, twice a month.</p>
           </div>
           <form onSubmit={handleSubmit(onSubmit)} noValidate className="w-full max-w-md">
             <div className="flex items-start gap-2">
@@ -135,7 +135,7 @@ export default function PublicFooter() {
                 {subscribed && !errors.email && (
                   <p className="mt-1.5 inline-flex items-center gap-1.5 text-xs text-champagne-light">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    Subscribed locally — no backend connected
+                    You're subscribed. Thank you for joining.
                   </p>
                 )}
               </div>

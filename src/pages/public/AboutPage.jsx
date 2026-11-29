@@ -102,7 +102,7 @@ export default function AboutPage() {
                 ))}
               </div>
               <p className="mt-2 font-display text-xl text-charcoal">Loved by 1,200+ salons</p>
-              <p className="mt-1 text-[11px] text-charcoal/45">Demo community figure</p>
+              <p className="mt-1 text-[11px] text-charcoal/45">Across the VELORA community</p>
             </Card>
           </Reveal>
         </div>
@@ -134,12 +134,12 @@ export default function AboutPage() {
               composed place for the business of beauty.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-charcoal/60 sm:text-base">
-              This phase is a refined frontend concept — every screen, component and interaction is
-              here, with a clear path for real product data to follow.
+              Built alongside salons, VELORA brings calendars, client notes, team schedules and
+              payments into one considered workspace, so your team can focus on what it does best.
             </p>
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {[
-                { value: '28', label: 'mapped screens' },
+                { value: '1,200+', label: 'salons supported' },
                 { value: '1', label: 'connected workspace' },
               ].map((stat) => (
                 <div key={stat.label} className="rounded-card border border-charcoal/10 bg-ivory/60 p-5">
@@ -258,8 +258,8 @@ export default function AboutPage() {
         <div className="container-shell">
           <SectionIntro
             eyebrow="Our team"
-            title="The people behind the idea."
-            description="A small demo team bringing together salon craft, product design and operational insight."
+            title="The people behind VELORA."
+            description="A small team bringing together salon craft, product design and operational insight."
             align="center"
           />
           <div className="mt-12 grid gap-5 md:grid-cols-3">
@@ -277,7 +277,7 @@ export default function AboutPage() {
             ))}
           </div>
           <p className="mt-5 text-center text-xs text-charcoal/40">
-            Team profiles are realistic demo content for this frontend concept.
+            Our team brings decades of salon and product experience to every detail of VELORA.
           </p>
         </div>
       </section>

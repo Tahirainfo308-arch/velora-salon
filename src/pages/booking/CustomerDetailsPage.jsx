@@ -56,7 +56,7 @@ export default function CustomerDetailsPage() {
       <PageHeader
         eyebrow="Booking · Step 5"
         title="Your details"
-        description="Tell us how to reach you. This demo stores your details locally only."
+        description="Tell us how to reach you before your visit. Your details stay private and secure."
       />
 
       <div className="mt-10 grid gap-6 lg:grid-cols-[1.5fr_0.7fr]">

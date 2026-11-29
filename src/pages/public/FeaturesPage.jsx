@@ -55,7 +55,7 @@ const previews = [
     title: 'Revenue insight',
     description: 'Payments, expenses and service performance presented without clutter.',
     value: '+31%',
-    label: 'average demo uplift',
+    label: 'average revenue uplift',
     bars: [38, 52, 48, 70, 66, 82, 94],
   },
 ]
@@ -133,7 +133,7 @@ export default function FeaturesPage() {
               </Button>
             </div>
             <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3">
-              {['No backend required', 'Responsive by design', 'Demo-ready data'].map((item) => (
+              {['Secure cloud workspace', 'Responsive by design', 'Live salon insights'].map((item) => (
                 <span key={item} className="inline-flex items-center gap-2 text-xs text-charcoal/50">
                   <Check className="h-3.5 w-3.5 text-champagne-dark" />
                   {item}
@@ -241,9 +241,9 @@ export default function FeaturesPage() {
       <section className="bg-ivory py-20 sm:py-24">
         <div className="container-shell">
           <SectionIntro
-            eyebrow="Workspace previews"
+            eyebrow="Your workspace"
             title="One view for every moving part."
-            description="A glimpse of the dashboards that keep appointments, clients and revenue connected."
+            description="The dashboards that keep appointments, clients and revenue connected, ready the moment you sign in."
           />
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
             {previews.map((preview, index) => {
@@ -255,7 +255,7 @@ export default function FeaturesPage() {
                       <span className="flex h-11 w-11 items-center justify-center rounded-full bg-rose/60 text-burgundy">
                         <Icon className="h-4 w-4" />
                       </span>
-                      <Badge tone="neutral">Live demo</Badge>
+                      <Badge tone="neutral">Live view</Badge>
                     </div>
                     <h3 className="mt-6 font-display text-xl text-charcoal">{preview.title}</h3>
                     <p className="mt-3 text-sm leading-relaxed text-charcoal/55">{preview.description}</p>
@@ -294,7 +294,7 @@ export default function FeaturesPage() {
             </Card>
           </Reveal>
           <p className="mt-4 text-center text-xs text-charcoal/40">
-            Comparison is illustrative demo content for this frontend experience.
+            Built for salons, not adapted from generic tools.
           </p>
         </div>
       </section>
@@ -313,8 +313,8 @@ export default function FeaturesPage() {
                 Bring every detail together.
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ivory/60">
-                Explore the workspace with demo data, or speak with our team about the next stage of
-                the platform.
+                Explore the workspace with a 14-day free trial, or speak with our team about the
+                right plan for your salon.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">
                 <Button as={Link} to="/register" variant="warm" size="lg" rightIcon={ArrowRight}>

@@ -31,7 +31,7 @@ export default function BookingConfirmationPage() {
         <PageHeader eyebrow="Booking · Complete" title="No active confirmation" />
         <EmptyState
           title="Nothing to confirm yet"
-          description="Complete the booking steps to generate a local reservation reference."
+          description="Complete the booking steps to receive your reservation reference."
           action={<Button as={Link} to="/book">Start booking</Button>}
           className="mt-10"
         />
@@ -59,7 +59,7 @@ export default function BookingConfirmationPage() {
       <PageHeader
         eyebrow="Booking · Step 6"
         title="Your appointment is reserved"
-        description="This confirmation screen completes the frontend booking journey. No payment or backend action has been made."
+        description="Your reservation is confirmed. We look forward to welcoming you."
       />
 
       <Card className="mt-10 overflow-hidden">
@@ -69,8 +69,8 @@ export default function BookingConfirmationPage() {
           </span>
           <h2 className="mt-6 font-display text-3xl text-charcoal">Thank you, {draft.customer?.name?.split(' ')[0]}</h2>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-charcoal/55">
-            We have composed a summary of your visit. In the next phase, this is where confirmation
-            emails and calendar invites would be connected.
+            A summary of your visit is below. Your confirmation and visit details are ready for your
+            records.
           </p>
           <Badge tone="burgundy" className="mt-6">Reservation reference · {draft.reference}</Badge>
         </div>

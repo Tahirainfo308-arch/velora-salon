@@ -88,7 +88,7 @@ export default function SettingsPage() {
       <AdminPageHeader
         eyebrow="Admin / Settings"
         title="Settings"
-        description="Manage your salon profile, business preferences and workspace experience."
+        description="Manage your salon profile, business details and workspace preferences."
         actions={
           <Button type="submit" leftIcon={Save}>
             {saved ? 'Saved' : 'Save changes'}
@@ -145,7 +145,7 @@ export default function SettingsPage() {
 
           {tab === 'business' && (
             <Card>
-              <CardHeader title="Business information" description="Core operational details used throughout the admin." />
+              <CardHeader title="Business information" description="Core business details used throughout your workspace." />
               <CardContent className="grid gap-5 sm:grid-cols-2">
                 <Select
                   label="Currency"
@@ -209,7 +209,7 @@ export default function SettingsPage() {
 
           {tab === 'appearance' && (
             <Card>
-              <CardHeader title="Appearance preferences" description="Adjust the workspace feel for your team." />
+              <CardHeader title="Appearance preferences" description="Set workspace preferences for your team." />
               <CardContent className="grid gap-5 sm:grid-cols-2">
                 <Select
                   label="Interface density"
@@ -230,7 +230,7 @@ export default function SettingsPage() {
                   ]}
                 />
                 <div className="sm:col-span-2 rounded-control border border-charcoal/10 bg-ivory/40 p-4">
-                  <p className="text-sm font-medium text-charcoal">Preview</p>
+                  <p className="text-sm font-medium text-charcoal">Workspace layout</p>
                   <p className="mt-1 text-xs text-charcoal/50">Theme: {settings.appearance.theme} · Density: {settings.appearance.density}</p>
                   <div className={cn('mt-4 grid gap-3 sm:grid-cols-3', settings.appearance.density === 'Compact' && 'gap-2')}>
                     {['Bookings', 'Revenue', 'Clients'].map((item) => (

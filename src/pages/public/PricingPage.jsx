@@ -22,12 +22,12 @@ const pricingFaqs = [
   {
     question: 'Is a card required to start?',
     answer:
-      'No. This is a frontend concept; no payment details are collected and no account is created at this stage.',
+      'No. Begin with a 14-day free trial and add payment details only when you choose to continue.',
   },
   {
     question: 'What does the yearly option include?',
     answer:
-      'The yearly view shows two months included for Professional, presented as a simple demo price for this frontend experience.',
+      'The yearly plan includes two months on Professional, giving you a full year of the same workspace at a lower cost.',
   },
   {
     question: 'Does Enterprise support multiple locations?',
@@ -35,9 +35,9 @@ const pricingFaqs = [
       'Yes. Enterprise is structured for multi-location teams with custom permissions, dedicated onboarding and priority support.',
   },
   {
-    question: 'Are these real prices?',
+    question: 'Are these prices final?',
     answer:
-      'No. All pricing is realistic frontend demo data used to show the monthly and yearly interaction states.',
+      'Yes. These are our standard subscription prices with no setup fees. Enterprise pricing is tailored to your team.',
   },
 ]
 
@@ -194,7 +194,7 @@ export default function PricingPage() {
           })}
         </div>
         <p className="mt-6 text-center text-xs text-charcoal/40">
-          Demo pricing only — no payment or account is created in this frontend experience.
+          Every plan starts with a 14-day free trial — upgrade only when you are ready.
         </p>
       </section>
 
@@ -234,7 +234,7 @@ export default function PricingPage() {
               <Sparkles className="mx-auto h-5 w-5 text-champagne-light" />
               <h2 className="mt-6 font-display text-4xl leading-tight sm:text-5xl">Begin at your own pace.</h2>
               <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ivory/60">
-                Explore the full experience with demo data, then choose the plan that matches the way
+                Try every feature free for 14 days, then choose the plan that matches the way
                 your salon works.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">

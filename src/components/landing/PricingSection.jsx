@@ -74,7 +74,7 @@ export default function PricingSection() {
           ))}
         </div>
         <p className="mt-8 text-center text-[10px] uppercase tracking-[0.18em] text-charcoal/35">
-          Frontend demo pricing — no payment is collected
+          Thoughtful plans for every stage of your salon journey
         </p>
       </div>
     </section>

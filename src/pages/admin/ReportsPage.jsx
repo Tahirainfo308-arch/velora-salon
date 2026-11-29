@@ -140,7 +140,7 @@ export default function ReportsPage() {
       <AdminPageHeader
         eyebrow="Admin / Reports"
         title="Reports & analytics"
-        description="Understand revenue, booking behavior, service demand and team performance at a glance."
+        description="Track revenue, bookings, service demand and team performance across the salon."
         actions={
           <>
             <FilterSelect label="Date range" value={range} onChange={setRange} options={RANGE_OPTIONS} className="w-[160px]" />
@@ -157,7 +157,7 @@ export default function ReportsPage() {
             <Input label="Start date" type="date" value={customStart} onChange={(event) => setCustomStart(event.target.value)} />
             <Input label="End date" type="date" value={customEnd} onChange={(event) => setCustomEnd(event.target.value)} />
           </div>
-          <p className="mt-3 text-xs text-charcoal/45">Custom range updates export naming and reflects a selected reporting window in this demo.</p>
+          <p className="mt-3 text-xs text-charcoal/45">Custom ranges update the export name and reflect the selected reporting window.</p>
         </Card>
       )}
 

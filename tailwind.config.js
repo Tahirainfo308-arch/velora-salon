@@ -4,22 +4,22 @@ export default {
     extend: {
       colors: {
         burgundy: {
-          DEFAULT: '#542536',
-          dark: '#3E1A28',
-          light: '#7A3E52',
+          DEFAULT: '#760031',
+          dark: '#4A001F',
+          light: '#A43355',
         },
-        ivory: '#F8F4EE',
+        ivory: '#FFF9F2',
         champagne: {
-          DEFAULT: '#C6A477',
-          light: '#E4D1B6',
-          dark: '#A8875D',
+          DEFAULT: '#FEEC41',
+          light: '#FFF6A8',
+          dark: '#8A6A12',
         },
-        rose: '#E8D5D2',
+        rose: '#FFE3E1',
         charcoal: '#272323',
-        flame: '#C40C0C',
-        ember: '#FF6500',
-        marigold: '#FF8A08',
-        gold: '#FFC100',
+        plum: '#760031',
+        crimson: '#D51C39',
+        coral: '#FF6060',
+        sunshine: '#FEEC41',
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
@@ -27,7 +27,7 @@ export default {
       },
       boxShadow: {
         soft: '0 12px 30px -18px rgba(39, 35, 35, 0.24)',
-        lift: '0 24px 60px -30px rgba(84, 37, 54, 0.35)',
+        lift: '0 24px 60px -30px rgba(118, 0, 49, 0.42)',
       },
       borderRadius: {
         control: '10px',

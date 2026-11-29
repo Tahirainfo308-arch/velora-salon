@@ -230,7 +230,7 @@ export default function AdminServicesPage() {
       <AdminPageHeader
         eyebrow="Admin / Services"
         title="Services"
-        description="Curate the treatments, pricing and team behind every Velora experience."
+        description="Manage treatments, pricing and assigned team members across your service menu."
         actions={
           <Button leftIcon={Plus} onClick={openCreate}>
             Add service
@@ -440,7 +440,7 @@ export default function AdminServicesPage() {
         open={Boolean(deleting)}
         onClose={() => setDeleteId(null)}
         title="Delete service?"
-        description="This removes the service from your admin menu. This action is local to your demo data."
+        description="This removes the service from your service menu."
         footer={
           <>
             <Button variant="outline" onClick={() => setDeleteId(null)}>Keep service</Button>

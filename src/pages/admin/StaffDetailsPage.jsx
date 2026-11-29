@@ -256,7 +256,7 @@ export default function StaffDetailsPage() {
                 <PerformanceCard
                   label="Revenue"
                   value={formatCurrency(member.revenue)}
-                  detail="Generated for the studio"
+                  detail="Across assigned appointments"
                   icon={Wallet}
                 />
                 <PerformanceCard
@@ -268,7 +268,7 @@ export default function StaffDetailsPage() {
                 <PerformanceCard
                   label="Commission"
                   value={`${member.commission}%`}
-                  detail="On generated revenue"
+                  detail="Based on booking revenue"
                   icon={Sparkles}
                 />
               </div>
@@ -338,7 +338,7 @@ export default function StaffDetailsPage() {
               </Card>
 
               <Card className="overflow-hidden">
-                <CardHeader title="Specialties" description="What this member is known for." />
+                <CardHeader title="Specialties" description="Services this member specializes in." />
                 <CardContent className="flex flex-wrap gap-2">
                   {member.specialties?.length ? (
                     member.specialties.map((specialty) => (

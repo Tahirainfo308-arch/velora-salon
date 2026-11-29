@@ -263,7 +263,7 @@ export default function ClientDetailsPage() {
                   />
                 </CardContent>
                 <CardFooter>
-                  <p className="text-xs text-charcoal/45">Saved locally in this browser.</p>
+                  <p className="text-xs text-charcoal/45">Notes are saved to this client record.</p>
                   <div className="flex gap-2">
                     <Button
                       variant="ghost"

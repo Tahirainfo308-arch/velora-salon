@@ -249,7 +249,7 @@ export default function ExpensesPage() {
         open={Boolean(deleting)}
         onClose={() => setDeleteId(null)}
         title="Delete expense?"
-        description="This will remove the expense from your local demo records."
+        description="This removes the expense from your workspace records."
         footer={
           <>
             <Button variant="outline" onClick={() => setDeleteId(null)}>Keep expense</Button>

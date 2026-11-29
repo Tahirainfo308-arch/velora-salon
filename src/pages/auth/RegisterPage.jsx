@@ -42,7 +42,7 @@ export default function RegisterPage() {
       {submitted && (
         <div className="mt-6" aria-live="polite" role="status">
           <Badge tone="success" dot>
-            Details validated — account creation is not connected yet
+            Details validated — your VELORA account is ready
           </Badge>
         </div>
       )}

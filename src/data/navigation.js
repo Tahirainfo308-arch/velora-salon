@@ -54,7 +54,7 @@ export const footerLinkGroups = [
       { label: 'Services', to: '/#services' },
       { label: 'Pricing', to: '/#pricing' },
       { label: 'FAQ', to: '/#faq' },
-      { label: 'Dashboard preview', to: '/admin' },
+      { label: 'Your workspace', to: '/admin' },
     ],
   },
   {

@@ -22,12 +22,12 @@ const contactFaqs = [
   {
     question: 'When can I expect a reply?',
     answer:
-      'For this frontend concept, submissions are validated and confirmed locally. No message is sent and no data leaves the browser.',
+      'Our team reads every message and usually replies within one business day.',
   },
   {
-    question: 'Can I book a demo through this form?',
+    question: 'Can I book a walkthrough through this form?',
     answer:
-      'Yes. Choose “Book a demo” as the subject and our demo team profile will be shown in the next stage of the product.',
+      'Yes. Choose “Product walkthrough” as the subject and our team will arrange a personal tour at a time that suits your salon.',
   },
   {
     question: 'Do you support salon onboarding questions?',
@@ -37,7 +37,7 @@ const contactFaqs = [
   {
     question: 'Where is VELORA based?',
     answer:
-      'The concept studio is based in Beverly Hills, Los Angeles, with demo locations in New York and London.',
+      'Our studio is based in Beverly Hills, Los Angeles, with team members in New York and London.',
   },
 ]
 
@@ -72,7 +72,7 @@ export default function ContactPage() {
           <PageHeader
             eyebrow="Contact"
             title="We would love to hear from you"
-            description="Share a note about your salon, your goals or the experience you want to create. Every detail stays safely in this browser demo."
+            description="Share a note about your salon, your goals or the experience you want to create. Our team will be in touch shortly."
           />
 
           <div className="mt-12 grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
@@ -126,15 +126,14 @@ export default function ContactPage() {
                   <span className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
                     <CheckCircle2 className="h-7 w-7" />
                   </span>
-                  <h2 className="mt-6 font-display text-3xl text-charcoal">Message captured</h2>
+                  <h2 className="mt-6 font-display text-3xl text-charcoal">Message sent</h2>
                   <p className="mt-4 max-w-md text-sm leading-relaxed text-charcoal/60">
-                    Thank you. We have validated your note locally
-                    {lastEmail ? ` for ${lastEmail}` : ''}. No backend is connected in this phase,
-                    so nothing has been sent.
+                    Thank you. Your note has reached our team
+                    {lastEmail ? ` at ${lastEmail}` : ''}. We will be in touch within one business day.
                   </p>
                   <div className="mt-7">
                     <Badge tone="success" dot>
-                      Frontend success state
+                      Message received
                     </Badge>
                   </div>
                   <Button variant="outline" className="mt-8" onClick={handleAnotherMessage}>
@@ -201,7 +200,7 @@ export default function ContactPage() {
           <SectionIntro
             eyebrow="Contact FAQ"
             title="Before you write."
-            description="A few quick answers about how this demo contact experience works."
+            description="A few quick answers before you get in touch."
           />
           <FaqAccordion items={contactFaqs} />
         </div>

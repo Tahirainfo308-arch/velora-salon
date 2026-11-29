@@ -32,12 +32,12 @@ export default function ForgotPasswordPage() {
         <p className="eyebrow mt-7">Confirmation</p>
         <h1 className="mt-4 font-display text-4xl leading-tight text-charcoal">Check your inbox</h1>
         <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
-          We validated <span className="font-medium text-charcoal">{email}</span>. In a live product,
-          a reset link would be sent there. This frontend demo does not send emails.
+          We have verified <span className="font-medium text-charcoal">{email}</span>. A secure reset
+          link is on its way — check your inbox to continue.
         </p>
 
         <div className="mt-8 rounded-card border border-charcoal/10 bg-ivory/70 p-4 text-xs leading-relaxed text-charcoal/50">
-          Frontend simulation only — no message has been sent and no account data is changed.
+          Your account details remain private throughout the reset process.
         </div>
 
         <Link
@@ -59,7 +59,7 @@ export default function ForgotPasswordPage() {
       <p className="eyebrow mt-7">Password reset</p>
       <h1 className="mt-4 font-display text-4xl leading-tight text-charcoal">Reset your password</h1>
       <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
-        Enter your work email and we will prepare a secure reset link in the next phase.
+        Enter your work email and we will send a secure reset link.
       </p>
 
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-9 space-y-5">

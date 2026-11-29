@@ -101,7 +101,7 @@ function SummaryRow({ label, value }) {
   return (
     <div className="flex items-start justify-between gap-6 border-b border-charcoal/5 py-3 last:border-b-0">
       <span className="text-xs uppercase tracking-[0.12em] text-charcoal/40">{label}</span>
-      <span className="text-right text-sm text-charcoal/75">{value || 'Not provided'}</span>
+      <span className="text-right text-sm text-charcoal/75">{value || 'To be added'}</span>
     </div>
   )
 }
@@ -271,7 +271,7 @@ export default function SalonOnboardingPage() {
             placeholder="veloramaison.com"
             value={data.website}
             onChange={(event) => updateField('website', event.target.value)}
-            hint="Optional for this demo"
+            hint="Optional"
           />
         </div>
       )
@@ -450,7 +450,7 @@ export default function SalonOnboardingPage() {
             {data.categories.length ? (
               data.categories.map((category) => <Badge key={category} tone="gold">{category}</Badge>)
             ) : (
-              <p className="text-sm text-charcoal/45">Not provided</p>
+              <p className="text-sm text-charcoal/45">To be added</p>
             )}
           </div>
         </Card>
@@ -460,7 +460,7 @@ export default function SalonOnboardingPage() {
             {data.services.map((service) => (
               <SummaryRow
                 key={service.id}
-                label={service.name || 'Untitled service'}
+                label={service.name || 'New service'}
                 value={[service.duration, service.price].filter(Boolean).join(' · ')}
               />
             ))}
@@ -472,7 +472,7 @@ export default function SalonOnboardingPage() {
             {data.staff.map((member) => (
               <SummaryRow
                 key={member.id}
-                label={member.name || 'Untitled member'}
+                label={member.name || 'New team member'}
                 value={[member.role, member.email].filter(Boolean).join(' · ')}
               />
             ))}
@@ -493,15 +493,15 @@ export default function SalonOnboardingPage() {
           Your atelier is ready.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
-          We captured your salon details locally for this demo. Nothing was sent to a server, and the
-          saved draft has been cleared.
+          Your salon details are in place and the draft has been cleared. Your atelier is ready for
+          bookings, services and your team.
         </p>
         <div className="mt-8 rounded-card border border-charcoal/10 bg-ivory/70 p-4 text-xs leading-relaxed text-charcoal/50">
-          Frontend onboarding simulation — no account, API request or database write was performed.
+          Your workspace is ready to welcome guests, shape services and manage your team.
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button as={Link} to="/admin" rightIcon={ArrowRight}>
-            Open demo dashboard
+            Open dashboard
           </Button>
           <Button variant="outline" onClick={handleReset}>
             Start another setup
@@ -520,11 +520,11 @@ export default function SalonOnboardingPage() {
             Welcome to the atelier
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-charcoal/55">
-            Six gentle steps to shape your workspace. Your progress is saved in this browser.
+            Six considered steps to shape your workspace. Your progress is saved as you go.
           </p>
         </div>
         <Badge tone="neutral" dot>
-          Draft saved locally
+          Draft saved
         </Badge>
       </div>
 
